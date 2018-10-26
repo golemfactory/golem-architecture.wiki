@@ -1,0 +1,59 @@
+## 25.10.2018 - Demand & Offer - Pricing
+
+**Participants:** JZ, JR, MF, AW, MB
+
+**Summary:** Spontaneous catch-up/review chat with Julian. Recap of proposed pricing function model and price estimation request mechanism - idea of DSL dedicated to Golem Service Pricing considered. 
+
+## 25.10.2018 - Market & Market actions
+
+Brainstorm of possible Demand&Offer matching implementations.
+
+**Participants:** PJ (absent), JR, MB
+
+**Summary:** Postponed
+
+## 25.10.2018 - Provider metamodel - Review
+
+**Participants:** MF, AW, MB
+
+Review session of the Provider metamodel.
+
+**Summary:** Updates to  https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.bdg90ydyrsrs **Section 3.2.**
+
+## 24.10.2018 - Demand & Offer - Properties lifecycle
+
+**Participants:** PJ (absent), JR, MB
+
+**Summary:** Postponed
+
+## 23.10.2018 - Requestor logical modules - Catch-up
+
+**Participants:** JR, MB
+
+**Summary:** Logical concepts of Golem Requestor Application architectures, persisted in https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.bdg90ydyrsrs **Section 3.1.**
+
+## 23.10.2018 - Requestor logical modules - Brainstorm
+
+**Participants:** MF, MB
+
+Working session aimed at drafting component breakdown of Golem Requestor side implementation.
+
+**Summary:** Notes persisted in https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.bdg90ydyrsrs **Section 3.3.**
+
+## 22.10.2018 - Demand & Offer - Pricing
+
+**Participants:** PJ, JR, MB
+
+Attempt to resolve the problem of comparing service prices.
+
+**Summary:** Idea of including an estimation request in Demand.
+Updated https://docs.google.com/document/d/1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY/edit# - "Service Price Estimating"
+
+
+## 19.10.2018 - Provider logical modules - Brainstorm
+
+**Participants:** MF, MB
+
+Working session aimed at drafting component breakdown of Golem Provider side implementation.
+
+**Summary:** Notes persisted in https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.bdg90ydyrsrs **Section 3.2.**
