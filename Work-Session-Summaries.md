@@ -4,6 +4,12 @@
 
 **Summary:** Review of pricing function ideas. Summary provided here: https://github.com/golemfactory/golem-architecture/wiki/Pricing-specifications
 
+## 25.10.2018 - Execution Environments
+
+**Participants:** JR, MF, PR, MK (ITL)
+
+**Summary:** Initial review of the definition of Execution Environments ("hosting" Plugins) for Golem. Summry of notes is here: https://github.com/golemfactory/golem-architecture/wiki/Execution-environments 
+
 ## 25.10.2018 - Demand & Offer - Pricing
 
 **Participants:** JZ, JR, MF, AW, MB
