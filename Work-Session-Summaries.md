@@ -1,3 +1,9 @@
+## 26.10.2018 - Demand & Offer - Pricing
+
+**Participants:** JR, MF, AW
+
+**Summary:** Review of pricing funciton ideas. Summary provided here: https://github.com/golemfactory/golem-architecture/wiki/Pricing-specifications
+
 ## 25.10.2018 - Demand & Offer - Pricing
 
 **Participants:** JZ, JR, MF, AW, MB
