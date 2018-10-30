@@ -1,4 +1,4 @@
-## 26.10.2018 - Demand & Offer - Pricing
+## 26.10.2018 - Demand & Offer - Pricing, cont.
 
 **Participants:** JR, MF, AW
 
