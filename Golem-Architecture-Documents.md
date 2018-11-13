@@ -1,0 +1,1 @@
+Below are links to the (drafts) of various documents specifying Golem 2.0 architecture. These will be later incorporated as proper Markdown documents within golem-architecture repo, but currently function as Google Docs to facilitate ease of commenting.
