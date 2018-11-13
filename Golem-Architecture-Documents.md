@@ -12,7 +12,7 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 ## 3. Building Blocks
 ### [BB01] Golem-net
 * [Golem Net API PoC Scope Definition](https://drive.google.com/open?id=1gMPQp1pHLvo8PjugGNJIE9G7SO21Qyd4njbjZlQPO-o)
-* [golem-net specification document](https://docs.google.com/document/d/1NWefx4sLKM3jpHWdHUMEUkUGiQO-o42o9TRN_58A6c8/edit?usp=sharing)
+* [Golem-net specification document](https://docs.google.com/document/d/1NWefx4sLKM3jpHWdHUMEUkUGiQO-o42o9TRN_58A6c8/edit?usp=sharing)
 
 ### [BB02] Demand&Offer Specification Language
 * [Golem Demand & Offer Specification Language](https://drive.google.com/open?id=1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY)
