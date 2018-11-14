@@ -16,3 +16,12 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 
 ### [BB02] Demand&Offer Specification Language
 * [Golem Demand & Offer Specification Language](https://drive.google.com/open?id=1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY)
+
+### Building Block candidates
+* Contract API
+** Agreement handshake protocol
+* SGX-graphene-ng execution stack
+* Golem SDK
+* User guide
+** Golem Core operator guide
+** Reference App user guides
