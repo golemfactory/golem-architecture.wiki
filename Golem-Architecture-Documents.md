@@ -25,3 +25,4 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 * User guide
  * Golem Core operator guide
  * Reference App user guides
+* Marketplace Economy Analysis Toolset (MEAT)
