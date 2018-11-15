@@ -22,6 +22,9 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
   * Agreement handshake protocol
 * SGX-graphene-ng execution stack
 * Golem SDK
+* Standard Provider Plugins (Execution Environments)
+  * Docker host
+  * "Trusted" Docker host (SGX-graphene-ng enabled)
 * User guide
   * Golem Core operator guide
   * Reference App user guides
