@@ -1,3 +1,10 @@
+## 15.11.2018 - Requestor metamodel - Review
+
+**Participants:** MF, AW
+
+**Summary:** TBC
+
+
 ## 26.10.2018 - Demand & Offer - Pricing, cont.
 
 **Participants:** JR, MF, AW
