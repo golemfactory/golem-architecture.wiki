@@ -1,3 +1,24 @@
+## 28.11.2018 - Golem Demand&Offer Matching - Follow-up
+
+**Participants:** PJ, PR, PCh, MB
+
+**Summary:** Discussed three main bidding models, "Tender model" suggested as most popular and practical. Homework assigned:
+
+MB: 
+1. Update "Demand&Offer Matching" with notes of discussed points.
+2. Update "Demand&Offer Specification Language" with a concept of Match Strength metric, which could be used in some implementations of matching algorithm for optimizations.
+3. Update "Market API" specification with Demand/Offer Remove & Unsubscribe operations.
+4. Reach out for R&D to ask for collaboration from Marcin Benke.
+
+PR & PCh:
+1. Work on a concept of "hybrid" implementation of matching algorithm, place relevant notes in "Demand&Offer Matching" document.
+
+## 27.11.2018 - Golem Demand&Offer Matching - Kick-off
+
+**Participants:** PJ, PR, PCh, MB
+
+**Summary:** Kick-off of Problem Statement discussion, results here: [https://docs.google.com/document/d/1yTupuRsN9DKVrK1TPhM6dBxKCAPk0wCB8KxRf57ZkV4/edit?usp=sharing](https://docs.google.com/document/d/1yTupuRsN9DKVrK1TPhM6dBxKCAPk0wCB8KxRf57ZkV4/edit?usp=sharing)
+
 ## 15.11.2018 - Requestor metamodel - Review
 
 **Participants:** MF, AW
