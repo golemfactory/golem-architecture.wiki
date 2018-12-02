@@ -7,6 +7,7 @@
 - Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
 - Review the conclusions re. generic graph model (explain how classic "matching in graph" may not be directly applicable here)
 - Discuss who can provide appropriate Golem Brass approach description for the doc?
+- Address PJs request to reiterate the generic scenarios (without going into specific implementations)
 - Walk through the Hybrid Implementation concept ideas.
 - Agree input to be given to MBenke as part of invitation to collaborate.
 
