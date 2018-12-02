@@ -1,3 +1,15 @@
+## 3.12.2018 - Golem Demand&Offer Matching - Follow-up 2
+
+**Participants:** PJ, PR, PCh, MB
+
+**Agenda:** 
+- Review the restructuring of Demand&Offer Matching Problem Statement section.
+- Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
+- Review the conclusions re. generic graph model (explain how classic "matching in graph" may not be directly applicable here)
+- Discuss who can provide appropriate Golem Brass approach description for the doc?
+- Walk through the Hybrid Implementation concept ideas.
+- Agree input to be given to MBenke as part of invitation to collaborate.
+
 ## 28.11.2018 - Golem Demand&Offer Matching - Follow-up
 
 **Participants:** PJ, PR, PCh, MB
