@@ -1,4 +1,4 @@
-## 3.12.2018 - Golem Demand&Offer Matching - Follow-up 2
+## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
 **Participants:** PJ, PR, PCh, MB
 
