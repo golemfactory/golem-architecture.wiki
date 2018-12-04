@@ -1,3 +1,10 @@
+## 6.12.2018 - Golem Demand&Offer Matching - Follow-up 3
+
+**Participants:** PJ, PR, PCh, MBenke, MB
+
+**Agenda:** 
+- Start building draft scenarios to cover
+
 ## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
 **Participants:** PJ, PR, PCh, MB
