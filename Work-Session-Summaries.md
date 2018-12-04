@@ -3,7 +3,10 @@
 **Participants:** PJ, PR, PCh, MBenke, MB
 
 **Agenda:** 
+- Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
 - Start building draft scenarios to cover
+- Walk through the Hybrid Implementation concept ideas.
+- Agree input to be given to MBenke as part of invitation to collaborate.
 
 ## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
@@ -11,12 +14,14 @@
 
 **Agenda:** 
 - Review the restructuring of Demand&Offer Matching Problem Statement section.
-- Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
 - Review the conclusions re. generic graph model (explain how classic "matching in graph" may not be directly applicable here)
 - Discuss who can provide appropriate Golem Brass approach description for the doc?
 - Address PJs request to reiterate the generic scenarios (without going into specific implementations)
-- Walk through the Hybrid Implementation concept ideas.
-- Agree input to be given to MBenke as part of invitation to collaborate.
+
+**Homework:** 
+- MB: Write down description of the "Luxury Broker" scenario in the Use Cases section.
+- PJ: Review the "Problem Statement" section, add comments.
+- PR: Review the input on "Hybrid Implementation", add comments.
 
 ## 28.11.2018 - Golem Demand&Offer Matching - Follow-up
 
