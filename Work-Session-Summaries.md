@@ -3,6 +3,7 @@
 **Participants:** PJ, PR, PCh, MBenke, MB
 
 **Agenda:** 
+- Walk through the proposed Service Standardization rules.
 - Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
 - Start building draft scenarios to cover
 - Walk through the Hybrid Implementation concept ideas.
