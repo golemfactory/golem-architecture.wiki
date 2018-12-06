@@ -7,7 +7,7 @@
 
 ## 7.12.2018 - Golem Demand&Offer Matching - Follow-up 3
 
-**Participants:** PJ, PR, PCh, MBenke, MB
+**Participants:** PJ, PR, PCh, MB
 
 **Agenda:** 
 - Walk through the proposed Service Standardization rules.
