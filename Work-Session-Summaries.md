@@ -1,3 +1,10 @@
+## 11.12.2018 - Golem Demand&Offer Matching - Follow-up 4
+
+**Participants:** PJ, PR, PCh, MBenke, MB
+
+**Agenda:** 
+
+
 ## 7.12.2018 - Golem Demand&Offer Matching - Follow-up 3
 
 **Participants:** PJ, PR, PCh, MBenke, MB
@@ -5,8 +12,11 @@
 **Agenda:** 
 - Walk through the proposed Service Standardization rules.
 - Walk through the amendments to Demand&Offer Specs Language changes (Strong/Weak Matching, Strength Metrics)
-- Start building draft Matching Use Case scenarios to cover
+- Start building draft Matching Use Case scenarios to cover.
 - Walk through the Hybrid Implementation concept ideas.
+
+**Homework:** 
+- MB: 
 
 ## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
