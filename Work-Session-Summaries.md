@@ -16,7 +16,8 @@
 - Walk through the Hybrid Implementation concept ideas.
 
 **Homework:** 
-- MB: 
+- MB: Rewrite the Golem Brass Task protocol into the Matching doc.
+- 
 
 ## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
