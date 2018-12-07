@@ -3,6 +3,10 @@
 **Participants:** PJ, PR, PCh, MBenke, MB
 
 **Agenda:** 
+- Review Hybrid Implementation
+   - Including the 2 scenarios description given as homework
+- Review draft Matching Use Case scenarios to cover.
+
 
 
 ## 7.12.2018 - Golem Demand&Offer Matching - Follow-up 3
@@ -17,7 +21,10 @@
 
 **Homework:** 
 - MB: Rewrite the Golem Brass Task protocol into the Matching doc.
-- 
+- MB: Elaborate on Service Standards structures (examples needed for both hierarchical and multidimensional) - Question: how can we define the decomposition rules for categories/dimension? In other words: what approach do we take to define the standard?
+- MB: Elaborate more on anti-spam requirements in Market API as well as Contract API (to prevent spamming there must be some cost incurred on sending party)
+- PR/PCh: Please elaborate on implementation of two scenarios in Hybrid Matching mechanism?
+- MB: Propose options for more frequent iterations/catch-ups.
 
 ## 4.12.2018 - Golem Demand&Offer Matching - Follow-up 2
 
