@@ -3,6 +3,7 @@
 **Participants:** PJ, PR, PCh, MBenke, MB
 
 **Agenda:** 
+- Discuss options for more frequent interaction (daily catch-ups?)
 - Review Hybrid Implementation
    - Including the 2 scenarios description given as homework
 - Review draft Matching Use Case scenarios to cover.
