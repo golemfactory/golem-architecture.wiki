@@ -8,6 +8,17 @@
    - Including the 2 scenarios description given as homework
 - Review draft Matching Use Case scenarios to cover.
 
+** Notes **
+- For R&D squad for consideration - should we also consider a scenario of realistic interactive (presumably: pay-as-you-go) service? Progressive rendering? Transcoding?
+- 
+
+** Homework **
+- All: Do we allow Offers without pricing function (for "open" Offers)?
+- All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+- PR*PCh: Update the Hybrid Implementation description with specs for network nodes' responsibilities, including the mechanism for fetching "dynamic" properties.
+- MB: Think and porpose alternative syntax for prametrized properties.
+- MB: Send invites for daily catchups (12-13)
+
 
 
 ## 7.12.2018 - Golem Demand&Offer Matching - Follow-up 3
