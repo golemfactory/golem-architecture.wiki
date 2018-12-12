@@ -1,3 +1,9 @@
+## 13.12.2018 - Arch catch-up
+
+**Agenda:** 
+- Adjust timing for regular catch-ups
+
+
 ## 11.12.2018 - Golem Demand&Offer Matching - Follow-up 4
 
 **Participants:** PJ, PR, PCh, MBenke, MB
