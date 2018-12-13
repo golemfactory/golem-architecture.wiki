@@ -1,5 +1,8 @@
 ## 13.12.2018 - Arch catch-up
 
+**Notes:** 
+- Updated "Demand&Offer Specification Language" to add parametric/dynamic property syntax.
+
 **Agenda:** 
 - Adjust timing for regular catch-ups
 
