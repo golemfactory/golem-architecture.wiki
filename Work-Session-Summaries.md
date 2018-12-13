@@ -1,9 +1,19 @@
+## 14.12.2018 - Golem Demand&Offer Matching - Follow-up 5
+
+**Agenda:** 
+- Adjust timing for regular catch-ups
+- Review & reiterate the Market API operations? Is it sufficient, generic enough?
+- Review homework:
+  - All: Do we allow Offers without pricing function (for "open" Offers)?
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
 ## 13.12.2018 - Arch catch-up
 
 **Notes:** 
 - Updated "Demand&Offer Specification Language" to add parametric/dynamic property syntax.
 
 **Agenda:** 
+- Review the proposed Demand&Offer syntax changes
 - Adjust timing for regular catch-ups
 
 
