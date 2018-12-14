@@ -19,6 +19,9 @@
   - All: Do we allow Offers without pricing function (for "open" Offers)?
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
+Homework:
+- MB: reach out to dev team for support in designing specs for Market API Implementation
+
 ## 13.12.2018 - Arch catch-up
 
 **Notes:** 
