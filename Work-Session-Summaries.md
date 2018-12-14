@@ -1,9 +1,20 @@
+## 18.12.2018 - Golem Demand&Offer Matching - Follow-up 6
+
+**Agenda:** 
+- Review & reiterate the Market API operations? Is it sufficient, generic enough?
+   - Use Przemek's example first (where the requested service parameters change between "discovery" and "contract signing")
+- Review homework:
+  - All: Do we allow Offers without pricing function (for "open" Offers)?
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+
 ## 14.12.2018 - Golem Demand&Offer Matching - Follow-up 5
 
 **Agenda:** 
 - Adjust timing for regular catch-ups
 - Review diagram from JR?
 - Review & reiterate the Market API operations? Is it sufficient, generic enough?
+   - Use Przemek's example first (where the requested service parameters change between "discovery" and "contract signing")
 - Review homework:
   - All: Do we allow Offers without pricing function (for "open" Offers)?
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
