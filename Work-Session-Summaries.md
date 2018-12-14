@@ -20,7 +20,9 @@
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
 Homework:
-- MB: reach out to dev team for support in designing specs for Market API Implementation
+- MB: reach out to dev team for support in designing specs for Market API Implementation 
+- MB: Integrate all pending comments in docs
+- MB: Provide comments to the JR's high-level diagram 
 
 ## 13.12.2018 - Arch catch-up
 
