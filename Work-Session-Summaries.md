@@ -2,6 +2,7 @@
 
 **Agenda:** 
 - Adjust timing for regular catch-ups
+- Review diagram from JR?
 - Review & reiterate the Market API operations? Is it sufficient, generic enough?
 - Review homework:
   - All: Do we allow Offers without pricing function (for "open" Offers)?
