@@ -13,14 +13,9 @@
 **Agenda:** 
 - Adjust timing for regular catch-ups
 - Review diagram from JR?
-- Review & reiterate the Market API operations? Is it sufficient, generic enough?
-   - Use Przemek's example first (where the requested service parameters change between "discovery" and "contract signing")
-- Review homework:
-  - All: Do we allow Offers without pricing function (for "open" Offers)?
-  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
 Homework:
-- MB: reach out to dev team for support in designing specs for Market API Implementation 
+- MB: reach out to dev team for support in designing specs for Market API Implementation (done)
 - MB: Integrate all pending comments in docs
 - MB: Provide comments to the JR's high-level diagram 
 
