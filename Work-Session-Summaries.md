@@ -1,3 +1,10 @@
+## 21.12.2018 - Arch Workshop - High-level review
+
+**Agenda:** 
+- High-level walkthrough the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+- Review Homework:
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
 ## 18.12.2018 - Golem Demand&Offer Matching - Follow-up 6
 
 **Agenda:** 
@@ -5,7 +12,10 @@
    - Use Przemek's example first (where the requested service parameters change between "discovery" and "contract signing")
 - Review homework:
   - All: Do we allow Offers without pricing function (for "open" Offers)?
-  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+Homework:
+- MB: integrate comments in the Language and Matching documents
+- MB: send out the links to Contract API/Agreement handshake
 
 
 ## 14.12.2018 - Golem Demand&Offer Matching - Follow-up 5
