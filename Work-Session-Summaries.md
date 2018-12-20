@@ -1,7 +1,7 @@
 ## 21.12.2018 - Arch Workshop - High-level review
 
 **Agenda:** 
-- High-level walkthrough the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+- High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
 - Review Homework:
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
