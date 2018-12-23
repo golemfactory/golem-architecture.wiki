@@ -3,8 +3,9 @@
 **Agenda:** 
 - Follow-up of Market API review, discussion on method signatures and semantics:
   - Collect() - questions about objects returned by collect() call - are we ok with collect() returning both Demands/Offers and Dynamic Property resolution calls?
+  - Post() - if Post() is to be used for Demand/Offer negotiation, should it include the "accept"/"reject" flag?
 
-** Backlog **
+**Backlog:**
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
 - Homework:
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
