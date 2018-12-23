@@ -1,9 +1,21 @@
-## 21.12.2018 - Arch Workshop - High-level review
+## 28.12.2018 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
+- Follow-up of Market API review, discussion on method signatures and semantics:
+  - Collect() - questions about objects returned by collect() call - are we ok with collect() returning both Demands/Offers and Dynamic Property resolution calls?
+
+** Backlog **
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
-- Review Homework:
+- Homework:
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+## 21.12.2018 - Arch Workshop - Market API review
+
+**Agenda:** 
+- Reiteration of the interfaces of Market API and logic behind the methods. Market API defined as split in two sides, Requestor and Provider, each with following methods:
+  - Subscribe()
+  - Collect()
+  - Post()
 
 ## 18.12.2018 - Golem Demand&Offer Matching - Follow-up 6
 
