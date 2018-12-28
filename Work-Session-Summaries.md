@@ -1,9 +1,34 @@
+## 4.1.2019 - Arch Workshop - Market API review, cont.
+
+**Agenda:** 
+- Review homework (as listed below)
+
+**Backlog:**
+- High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+- Homework:
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
 ## 28.12.2018 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
 - Follow-up of Market API review, discussion on method signatures and semantics:
   - Collect() - questions about objects returned by collect() call - are we ok with collect() returning both Demands/Offers and Dynamic Property resolution calls?
   - Post() - if Post() is to be used for Demand/Offer negotiation, should it include the "accept"/"reject" flag?
+
+**Homework:**
+- (MB) Rewrite the Market API functions into "functions" (see comments in API doc) and integrate comments.
+   - eg. collect() on Requestor side must return both 'public' and 'private' Offers
+- (MB) Need to restore the find/scan() function (on both sides) - what would be the parameter of such function??? 
+Offer/Demand?
+- (All) For consideration:
+   - Alt-Golem compatibility - can Alt-Golem be implemented on MarketAPI, assuming that:
+    - Alt-Golem matching mechanism is based on a Market server (trusted)
+    - Alt-Golem is Data centre focused
+    - Alt-Golem handles "bulk offers"
+   - Unlimited
+    - Can Unlimited handle "bulk offers"?
+   - Do we want to distinguish "Suspended" agreement state???
+
 
 **Backlog:**
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
