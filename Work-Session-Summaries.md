@@ -1,6 +1,7 @@
 ## 4.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
+- Reiterate the shape of Market API, verify methods, parameters and results (as per Golem API Spec Section 5.2.2.)
 - Review homework (as listed below)
 
 **Backlog:**
