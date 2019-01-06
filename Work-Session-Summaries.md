@@ -1,13 +1,29 @@
-## 4.1.2019 - Arch Workshop - Market API review, cont.
+## 15.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
-- Reiterate the shape of Market API, verify methods, parameters and results (as per Golem API Spec Section 5.2.2.)
+- Reiterate the shape of Market API, verify methods, parameters and results (as per Golem API Spec Section 5.2.2. and Market API Swagger specs in [https://github.com/golemfactory/golem-model/tree/master/market/spec](https://github.com/golemfactory/golem-model/tree/master/market/spec))
 - Review homework (as listed below)
 
 **Backlog:**
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
 - Homework:
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+## 4.1.2019 - Arch Workshop - Market API review, cont.
+
+**Cancelled** 
+Time used for general catch-up on Golem situation and technical chat on low-level aspects of Market API.
+
+**Homework (for the week):**
+- (MB) Fill the gaps in Market API documentation (eg. remaining implementation options, put descriptions in to have it over with, etc.)
+- (MB) Read and understand the "[Anti-sybill Model 0](https://github.com/golemfactory/golem-model/blob/master/market/doc/Model0.pdf)"
+- (PR&PCh&AS?) Build draft specs of Market API Dedicated Protocol specs (GitHub markdown file in [https://github.com/golemfactory/golem-model/tree/master/market/spec](https://github.com/golemfactory/golem-model/tree/master/market/spec)?):
+   - Overview of Requestor & Provider side's implementation elements
+   - Description of how subscription works on each side (free-form diagram? UML communication diagram? UML sequence diagram?)
+   - Draft layout of messages used in the protocol
+   - For each of Market API methods - behaviour summary and/or pseudocode
+   
+
 
 ## 28.12.2018 - Arch Workshop - Market API review, cont.
 
