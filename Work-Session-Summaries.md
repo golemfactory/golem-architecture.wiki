@@ -9,9 +9,8 @@
 - Homework:
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
-## 4.1.2019 - Arch Workshop - Market API review, cont.
+## 4.1.2019 - Arch Workshop - Market API review, cont. (Cancelled)
 
-**Cancelled** 
 Time used for general catch-up on Golem situation and technical chat on low-level aspects of Market API.
 
 **Homework (for the week):**
