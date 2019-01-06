@@ -17,6 +17,7 @@ Time used for general catch-up on Golem situation and technical chat on low-leve
 **Homework (for the week):**
 - (MB) Fill the gaps in Market API documentation (eg. remaining implementation options, put descriptions in to have it over with, etc.)
 - (MB) Read and understand the "[Anti-sybill Model 0](https://github.com/golemfactory/golem-model/blob/master/market/doc/Model0.pdf)"
+- (MB) Continue on Demand&Offer Resolver prototype
 - (PR&PCh&AS?) Build draft specs of Market API Dedicated Protocol specs (GitHub markdown file in [https://github.com/golemfactory/golem-model/tree/master/market/spec](https://github.com/golemfactory/golem-model/tree/master/market/spec)?):
    - Overview of Requestor & Provider side's implementation elements
    - Description of how subscription works on each side (free-form diagram? UML communication diagram? UML sequence diagram?)
