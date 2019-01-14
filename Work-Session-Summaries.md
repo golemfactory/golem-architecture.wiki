@@ -1,6 +1,7 @@
 ## 15.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
+- Discuss with R&D (Lukasz Glen) the topics they had raised.
 - Reiterate the shape of Market API, verify methods, parameters and results (as per Golem API Spec Section 5.2.2. and Market API Swagger specs in [https://github.com/golemfactory/golem-model/tree/master/market/spec](https://github.com/golemfactory/golem-model/tree/master/market/spec))
 - Review homework (as listed below)
 
