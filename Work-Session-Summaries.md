@@ -1,9 +1,19 @@
+## 18.1.2019 - Arch Workshop - Market API review, cont.
+
+**Agenda:** 
+- Stamp the Market API description as (stable) :)
+- Status update ad Implementation specs
+- High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+
+**Backlog:**
+- Homework:
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
 ## 15.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
 - Discuss with R&D (Lukasz Glen) the topics they had raised.
 - Reiterate the shape of Market API, verify methods, parameters and results (as per Golem API Spec Section 5.2.2. and Market API Swagger specs in [https://github.com/golemfactory/golem-model/tree/master/market/spec](https://github.com/golemfactory/golem-model/tree/master/market/spec))
-- Review homework (as listed below)
 
 **Backlog:**
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
