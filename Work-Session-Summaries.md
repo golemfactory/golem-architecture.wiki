@@ -1,6 +1,7 @@
 ## 18.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
+- Discuss implementation of aspects
 - Stamp the Market API description as (stable) :)
 - Status update ad Implementation specs
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
