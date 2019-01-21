@@ -1,4 +1,4 @@
-## 22.1.2019 - Arch Workshop - Market API review, cont.
+## 23.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
 - Stamp the Market API description as (stable) 
