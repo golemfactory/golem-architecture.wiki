@@ -12,7 +12,8 @@
   - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 
 **Output**
-- Send invite for Tuesday to: team leads.
+- MB: Send invite for Tuesday to: team leads.
+- PR&MB hone the input to Brass Blender example.
 
 ## 23.1.2019 - Arch Workshop - Market API review, cont.
 
