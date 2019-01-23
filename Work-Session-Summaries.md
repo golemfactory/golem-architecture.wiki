@@ -1,3 +1,19 @@
+## 25.1.2019 - Arch Workshop - Market API review, cont.
+
+**Agenda:** 
+- Stamp the Market API description as (stable) 
+- Build a compelling Brass Blender (PR to extract sensible property examples for a valid description)
+- Discuss implementation of aspects
+- Status update ad Implementation specs
+- High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+
+**Backlog:**
+- Homework:
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+**Output**
+- Send invite for Tuesday to: team leads.
+
 ## 23.1.2019 - Arch Workshop - Market API review, cont.
 
 **Agenda:** 
