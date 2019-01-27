@@ -17,9 +17,13 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 ### [BB02] Demand&Offer Specification Language
 * [Golem Demand & Offer Specification Language](https://drive.google.com/open?id=1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY)
 
+### [BB03] Golem Computing Resource Standards
+* [Golem Computing Resource Standards Framework](https://drive.google.com/open?id=1CPGNZBPjNydbFFc-Vul9HeSVYwPTJJ3i8i9-VqUxwDQ)
+
+### [BB04] Golem Market Protocol
+* [[BB04.1] Golem Market API Specification](https://drive.google.com/open?id=1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)
+
 ### Building Block candidates
-* Contract API
-  * Agreement handshake protocol
 * SGX-graphene-ng execution stack
 * Golem SDK
 * Standard Provider Plugins (Execution Environments)
