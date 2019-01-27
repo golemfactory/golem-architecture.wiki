@@ -21,9 +21,14 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 * [Golem Computing Resource Standards Framework](https://drive.google.com/open?id=1CPGNZBPjNydbFFc-Vul9HeSVYwPTJJ3i8i9-VqUxwDQ)
 
 ### [BB04] Golem Market Protocol
-* [[BB04.1] Golem Market API Specification](https://drive.google.com/open?id=1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)
+* [Golem Market API Specification](https://drive.google.com/open?id=1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)
+* [Demand&Offer Matching - Problem Statement](https://drive.google.com/open?id=1yTupuRsN9DKVrK1TPhM6dBxKCAPk0wCB8KxRf57ZkV4)
+* (In Progress) Golem Market Distributed Protocol Implementation Specs
 
 ### Building Block candidates
+* Golem Activity API
+* Golem Onboarding API
+* Golem Payment API
 * SGX-graphene-ng execution stack
 * Golem SDK
 * Standard Provider Plugins (Execution Environments)
