@@ -7,7 +7,6 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 * [Golem Domain Model](https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.lqpsj0id1dvr)
 * [Golem Provider Metamodel](https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.xyq3dyv22vb2)
 * [Golem Requestor Metamodel](https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.47o38ykp2kha)
-* [Contract API - Agreement handshake protocol](https://docs.google.com/document/d/19MtGP6mQrS8BzOfE2jqVHSBPwYJtd96OvOw5PxuG61M/edit#heading=h.la4lsyqelwlq)
 
 ## 3. Building Blocks
 ### [BB01] Golem-net
