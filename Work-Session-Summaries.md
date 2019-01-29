@@ -1,9 +1,26 @@
+## 1.2.2019 - Arch Workshop - Provider Metamodel review
+
+**Agenda:** 
+- Return to Provider Metamodel and review the ativity flow in Provider implementation
+- Status update ad Implementation specs
+
+**Homework:**
+- MB: Prepare summary of topics to be covered and propose sequence & approach.
+
+**Backlog:**
+- Homework:
+  - All: Re "Standardization Framework" - What are sensible dimensions which should be standardized?
+
+
 ## 29.1.2019 - Arch Workshop - Market API finishing
 
 **Agenda:** 
-- Discuss implementation of aspects
 - Status update ad Implementation specs
+- Apply updates to D&O Specification Language
 - High-level walk through the remaining APIs/modules and sketch their interfaces, for the purpose of drawing a high-level end-2-end control flow through Golem software.
+
+**Homework:**
+- MB: Prepare summary of topics to be covered and propose sequence & approach.
 
 **Backlog:**
 - Homework:
