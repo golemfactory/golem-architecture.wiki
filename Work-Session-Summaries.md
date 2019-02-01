@@ -1,6 +1,7 @@
 ## 1.2.2019 - Arch Workshop - Provider Metamodel review
 
 **Agenda:** 
+- COnsider content that could be used for external publication
 - Return to Provider Metamodel and review the ativity flow in Provider implementation
 - Status update ad Implementation specs
 
