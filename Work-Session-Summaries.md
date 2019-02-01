@@ -1,12 +1,24 @@
+## 12.2.2019 - Arch Workshop - Provider Metamodel review
+
+**Agenda:** 
+- Review of standard artifact stubs in [repo](https://github.com/golemfactory/golem-architecture/tree/draft/standards)
+- Return to Provider Metamodel and review the activity flow in Provider implementation
+- Status update ad Implementation specs
+
+## 5.2.2019 - Arch Roadmap Communication Briefing
+
+**Agenda:** 
+- Meet MP to introduce to Golem Arch Roadmap
+
+
 ## 1.2.2019 - Arch Workshop - Provider Metamodel review
 
 **Agenda:** 
-- COnsider content that could be used for external publication
-- Return to Provider Metamodel and review the ativity flow in Provider implementation
-- Status update ad Implementation specs
+- Consider content that could be used for external publication - Invited MP for a walkthrough session on Tuesday
+- Started standards documentation stub in golem-architecture repository (drafts branch)
 
 **Homework:**
-- MB: Prepare summary of topics to be covered and propose sequence & approach.
+- PCh: Walkthrough https://docs.google.com/document/d/1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY/edit# and move the property samples into relevant property categories in https://github.com/golemfactory/golem-architecture/tree/draft/standards
 
 **Backlog:**
 - Homework:
