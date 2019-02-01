@@ -2,6 +2,7 @@
 
 **Agenda:** 
 - Review of standard artifact stubs in [repo](https://github.com/golemfactory/golem-architecture/tree/draft/standards)
+  - Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Implementation specs
 
