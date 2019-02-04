@@ -10,7 +10,9 @@
 
 **Agenda:** 
 - Meet MP to introduce to Golem Arch Roadmap
-
+  - Run through the Arch Method slidedeck
+  - Show current Building Blocks and their artifacts
+  - Show the subsequent actions spreadsheet and discuss Trello
 
 ## 1.2.2019 - Arch Workshop - Provider Metamodel review
 
