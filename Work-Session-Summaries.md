@@ -14,6 +14,9 @@
   - Show current Building Blocks and their artifacts
   - Show the subsequent actions spreadsheet and discuss Trello
 
+**Homework:**
+- MP: Explore the architectural document repository starting from "D&O Matching - Problem Statement". Provide feedback on what content seems potentially useful for external communication of Golem Arch proceedings.
+
 ## 1.2.2019 - Arch Workshop - Provider Metamodel review
 
 **Agenda:** 
