@@ -5,6 +5,8 @@
   - Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Implementation specs
+- [by P.Chr] naming clash: Marketplace vs Market API
+   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 
 ## 5.2.2019 - Arch Roadmap Communication Briefing
 
