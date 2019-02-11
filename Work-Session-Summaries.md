@@ -1,6 +1,7 @@
 ## 12.2.2019 - Arch Workshop - Provider Metamodel review
 
 **Agenda:** 
+- Discuss the multi-activity scenario of "dynamic sub tasks in video transcoding" in the context of Market API (raised by Radek)
 - Review of standard artifact stubs in [repo](https://github.com/golemfactory/golem-architecture/tree/draft/standards)
   - Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 - Return to Provider Metamodel and review the activity flow in Provider implementation
