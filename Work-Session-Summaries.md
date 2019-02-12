@@ -10,6 +10,7 @@
 
 **Agenda:** 
 - Licensing model chat
+  - Topic of App/Service Registry
 
 ## 12.2.2019 - Arch Workshop - Provider Metamodel review
 
