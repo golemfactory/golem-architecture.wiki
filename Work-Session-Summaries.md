@@ -1,13 +1,27 @@
-## 12.2.2019 - Arch Workshop - Provider Metamodel review
+## ??.2.2019 - Arch workshop - tbd
 
 **Agenda:** 
 - Discuss the multi-activity scenario of "dynamic sub tasks in video transcoding" in the context of Market API (raised by Radek)
+- [by P.Chr] naming clash: Marketplace vs Market API
+   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
+
+
+## 15.2.2019 - Arch Workshop - Licensing model chat
+
+**Agenda:** 
+- Licensing model chat
+
+## 12.2.2019 - Arch Workshop - Provider Metamodel review
+
+**Agenda:** 
 - Review of standard artifact stubs in [repo](https://github.com/golemfactory/golem-architecture/tree/draft/standards)
   - Re "Standardization Framework" - What are sensible dimensions which should be standardized?
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Implementation specs
-- [by P.Chr] naming clash: Marketplace vs Market API
-   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
+
+**Homework:**
+- PCh: Adjust standard stubs to layout agreed on meeting.
+- MB: Adjust Resolver poc to filter criteria format (types in constraints)
 
 ## 5.2.2019 - Arch Roadmap Communication Briefing
 
