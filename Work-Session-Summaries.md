@@ -1,4 +1,4 @@
-## 26.2.2019 - Arch workshop - Licensing model chat
+## 26.2.2019 - Arch workshop - Licensing model chat follow-up?
 
 **Agenda:** 
 - Licensing model chat
@@ -8,7 +8,7 @@
 - [by P.Chr] naming clash: Marketplace vs Market API
    > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 
-## 15.2.2019 - Arch Workshop - Provider Metamodel revisited
+## 15.2.2019 - Arch Workshop - Licensing model chat
 
 **Agenda:** 
 - Licensing model chat - first review of comments to document
