@@ -3,15 +3,38 @@
 **Agenda:** 
 - Licensing model chat
   - Topic of App/Service Registry
+- Return to Provider Metamodel and review the activity flow in Provider implementation
+- Status update ad Market API Distributed Protocol Implementation specs
+- [by P.Chr] naming clash: Marketplace vs Market API
+   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 
 ## 15.2.2019 - Arch Workshop - Provider Metamodel revisited
 
 **Agenda:** 
 - Licensing model chat - first review of comments to document
-- Return to Provider Metamodel and review the activity flow in Provider implementation
-- Status update ad Market API Distributed Protocol Implementation specs
-- [by P.Chr] naming clash: Marketplace vs Market API
-   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
+
+**Outcomes**
+- Licensing is a complex and multidimensional problem and requires further decomposition to isolate scenarios/cases to focus on.
+- One of scenario categories is license service implemented on blockchain - this looks like a separate (interesting) project where coupling with mainstream Golem implementation seems marginal (ie. Golem Apps may want to use such service, but it is not a dependency for Golem implementation, nor existing APIs)
+  - It would be worthwhile to include (in the license article) a study of existing blockchain-base software licensing solutions.
+- A question of App Manifest and its mandatory status: 
+  - The main benefit of such manifest is a binding of software package to licensing model & information.
+  - A separate App Manifest seems redundant, as:
+    - A Golem App (specific "integration": use case implementation UI) needs to be downloaded to Requestor node - and it includes logic to formulate Demands
+    - Demands include app description properties and relevant licensing properties (ie. the binding of license is implied by the Golem App itself)
+    - According to licensing properties the Provider side (ie. it's execution environment) should be able to validate the license (ie. calculate thumbprint of relevant payload to validate against License Service, etc.) - but the specifics of this activity are still very vague
+  - An App Store (as a catalogue of App Manifests) seems useful, but again - not really coupled with Golem Network itself. Ie. Golem Ecosystem does not require App Store to function properly.
+
+- Casual question - has MS Windows license conditions been validated - ie. do they allow "selling" computing power in a network such as Golem?
+
+**Homework**
+- ?? Need to specify the sequence of Simple Golem License usage scenario (the simplest case) - to identify any interactions/impact on Market API/Activity API.
+  - Eg. Is Simple Golem License resolution a case for property aspects maybe???
+- LG/WN: Liaise with Hoard team to exchange thoughts on TaaL concept.
+- It seems we need a follow-up. This time with objectives:
+  - Narrow-down the scope of focus.
+  - Formulate next steps
+
 
 ## 14.2.2019 - Arch Catch-up
 
