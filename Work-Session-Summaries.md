@@ -1,16 +1,21 @@
-## ??.2.2019 - Arch workshop - tbd
-
-**Agenda:** 
-- Discuss the multi-activity scenario of "dynamic sub tasks in video transcoding" in the context of Market API (raised by Radek)
-- [by P.Chr] naming clash: Marketplace vs Market API
-   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
-
-
-## 15.2.2019 - Arch Workshop - Licensing model chat
+## 26.2.2019 - Arch workshop - Licensing model chat
 
 **Agenda:** 
 - Licensing model chat
   - Topic of App/Service Registry
+
+## 15.2.2019 - Arch Workshop - Provider Metamodel revisited
+
+**Agenda:** 
+- Return to Provider Metamodel and review the activity flow in Provider implementation
+- Status update ad Market API Distributed Protocol Implementation specs
+- [by P.Chr] naming clash: Marketplace vs Market API
+   > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
+
+## 14.2.2019 - Arch Catch-up
+
+**Agenda:** 
+- Discuss the multi-activity scenario of "dynamic sub tasks in video transcoding" in the context of Market API (raised by Radek)
 
 ## 12.2.2019 - Arch Workshop - Provider Metamodel review
 
