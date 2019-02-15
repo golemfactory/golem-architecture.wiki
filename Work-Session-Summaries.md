@@ -7,6 +7,7 @@
 ## 15.2.2019 - Arch Workshop - Provider Metamodel revisited
 
 **Agenda:** 
+- Licensing model chat - first review of comments to document
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Market API Distributed Protocol Implementation specs
 - [by P.Chr] naming clash: Marketplace vs Market API
