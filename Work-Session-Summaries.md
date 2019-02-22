@@ -1,8 +1,12 @@
-## 26.2.2019 - Arch workshop - Licensing model chat follow-up?
+## 1.3.2019 - Arch workshop - Licensing model chat follow-up?
 
 **Agenda:** 
 - Licensing model chat
   - Topic of App/Service Registry
+
+## 27.2.2019 - Arch workshop - Recap open threads.
+
+**Agenda:** 
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Market API Distributed Protocol Implementation specs
 - [by P.Chr] naming clash: Marketplace vs Market API
