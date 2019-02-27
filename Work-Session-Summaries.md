@@ -1,17 +1,20 @@
 ## 1.3.2019 - Arch workshop 
 
 **Agenda:** 
-- ???
+- Define Golem Standards breakdown structure - define areas and hierarchy so that work on standards can be scaled across the team.
 
-## 27.2.2019 - Arch workshop - Recap open threads.
-
-**Agenda:** 
 - Return to Provider Metamodel and review the activity flow in Provider implementation
 - Status update ad Market API Distributed Protocol Implementation specs
 - [by P.Chr] naming clash: Marketplace vs Market API
    > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 - Decide the next steps in "Golem licenses" thread?
   - it seems there needs to be a decision of principle as to what level of legal compliance is expected. 
+
+
+## 27.2.2019 - Arch workshop - Recap open threads.
+
+**Agenda:** 
+- Recap the Golem Standard stub structure
 
 **Outcomes**
 - (Licenses) R&D squad needs to regroup and reconsider the licensing model. When ready - the adjusted vision shall be raised to "Arch workshop" forum with intent of placing license-related interactions within the *API context. Signal from R&D is expected when they are ready to return to the subject.
