@@ -13,6 +13,9 @@
 - Decide the next steps in "Golem licenses" thread?
   - it seems there needs to be a decision of principle as to what level of legal compliance is expected. 
 
+**Outcomes**
+- (Licenses) R&D squad needs to regroup and reconsider the licensing model. When ready - the adjusted vision shall be raised to "Arch workshop" forum with intent of placing license-related interactions within the *API context. Signal from R&D is expected when they are ready to return to the subject.
+
 ## 15.2.2019 - Arch Workshop - Licensing model chat
 
 **Agenda:** 
