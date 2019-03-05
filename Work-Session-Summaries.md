@@ -1,13 +1,19 @@
-## 5.3.2019 - Arch workshop 
+## 8.3.2019 - Arch workshop 
 
 **Agenda:** 
 - Review Golem Standards breakdown structure - check homework, propose assignment of standard definition work to people?
 - Status update ad Market API Distributed Protocol Implementation specs
-
 - Return to Provider Metamodel and review the activity flow in Provider implementation
    - Need to start outlining Activity API and Payment API.
+
+
 - [by P.Chr] naming clash: Marketplace vs Market API
    > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
+
+## 5.3.2019 - Arch workshop 
+
+**Agenda:** 
+- Review Golem Standards breakdown structure - check homework, added new standard areas & concepts (eg. caps, net, examples)
 
 ## 1.3.2019 - Arch workshop 
 
