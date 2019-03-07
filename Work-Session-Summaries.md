@@ -26,11 +26,15 @@ We have covered diverse TEE (mostly SGX) subjects and possible use-cases:
 - DRM
 - atomic swap
 - DEX
-- license enforcing/checking via SGX (e.g. local trusted license servers)
+- license enforcing/checking via SGX (e.g., local trusted license servers)
 - docker under Win via graphene
+- decentralized services
+  - e.g., streaming service (client may also be required to have some sort of TEE enabled)
+  - e.g., already mentioned game servers
+  - e.g., computational chemistry service (data confidentiality as one of the most important concerns)
 
 We also considered what to do next within Golem Unlimited
-- WASM: this friut is hanging much lower, but it seems less desirable from user perspective
+- WASM: this fruit is hanging much lower, but it seems less desirable from user perspective
 - SGX: technology is not yet mature and usable, but it could attract more users
 
 ### EDIT (from @v)
