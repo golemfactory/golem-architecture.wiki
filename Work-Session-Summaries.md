@@ -20,6 +20,9 @@
 ## 5.3.2019 - Arch catch-up - Enclave computing master vision
 We have covered diverse TEE (mostly SGX) subjects and possible use-cases:
 - SGX in gaming dev (supporting parts of game servers in TEE)
+  - bridge between game dev and BC
+  - server logic balancing (part of this logic can be hosted on clinets' machines)
+  - fully decentralized game servers
 - DRM
 - atomic swap
 - DEX
@@ -31,7 +34,7 @@ We also considered what to do next within Golem Unlimited
 - SGX: technology is not yet mature and usable, but it could attract more users
 
 ### EDIT (from @v)
-- distributed compilation in TEE
+- distributed compilation in TEE (studios do it all the time, utilizing resources from data centers; looks like a good fit for Unlimited)
 - cooking in TEE
 - parts of pipelines in TEE
 
