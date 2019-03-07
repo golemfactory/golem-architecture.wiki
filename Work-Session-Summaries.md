@@ -30,6 +30,10 @@ We also considered what to do next within Golem Unlimited
 - WASM: this friut is hanging much lower, but it seems less desirable from user perspective
 - SGX: technology is not yet mature and usable, but it could attract more users
 
+### EDIT (from @v)
+- distributed compilation in TEE
+- cooking in TEE
+- parts of pipelines in TEE
 
 ## 5.3.2019 - Arch workshop 
 
