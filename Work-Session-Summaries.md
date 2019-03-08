@@ -16,6 +16,7 @@
 
 Homework:
 - MB: Adjust the D&O Language Specs to latest syntax (props and samples). Also replace all .time.sec with duration_sec.
+- MB: Invent and unify the definition of usage vector property (golem.svc.usagevector vs golem.usage.vector???)
 
 ## 7.3.2019 - Arch catch-up - Enclave computing master vision
 We have covered diverse TEE (mostly SGX) subjects and possible use-cases:
