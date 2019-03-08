@@ -17,6 +17,9 @@
 - [by P.Chr] naming clash: Marketplace vs Market API
    > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 
+Homework:
+- MB: Adjust the D&O Language Specs to latest syntax (props and samples). Also replace all .time.sec with duration_sec.
+
 ## 7.3.2019 - Arch catch-up - Enclave computing master vision
 We have covered diverse TEE (mostly SGX) subjects and possible use-cases:
 - SGX in gaming dev (supporting parts of game servers in TEE)
