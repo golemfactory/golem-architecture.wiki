@@ -1,9 +1,20 @@
-## 12.3.2019 - Arch workshop 
+## 15.3.2019 - Arch workshop 
 
 **Agenda:** 
 - Return to Provider Metamodel and review the activity flow in Provider implementation (relate to the Market API DIstributed Protocol specs content)
    - Need to start outlining Activity API and Payment API.
 - Status update ad Market API Distributed Protocol Implementation specs
+
+## 12.3.2019 - Arch workshop 
+
+**Agenda:** 
+- Review of Baltic LSC workshop
+- Update to R&D team on the progress on Golem Computing Resource Standards
+
+Homework:
+- MB: Adjust the D&O Language Specs to latest syntax (props and samples). Also replace all .time.sec with duration_sec.
+- MB: Invent and unify the definition of usage vector property (golem.svc.usagevector vs golem.usage.vector???)
+- MB: Refactor the Provider model diagram to reflect the revised discussed design
 
 ## 8.3.2019 - Arch workshop 
 
@@ -14,9 +25,6 @@
 - [by P.Chr] naming clash: Marketplace vs Market API
    > it appears (at least to MP) that names: Marketplace (R&D is working on) and Market API (our work) can be confusing in communication. Do we need to rename one of them or just describe carefully?
 
-Homework:
-- MB: Adjust the D&O Language Specs to latest syntax (props and samples). Also replace all .time.sec with duration_sec.
-- MB: Invent and unify the definition of usage vector property (golem.svc.usagevector vs golem.usage.vector???)
 
 ## 7.3.2019 - Arch catch-up - Enclave computing master vision
 We have covered diverse TEE (mostly SGX) subjects and possible use-cases:
