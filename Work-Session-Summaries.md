@@ -10,6 +10,9 @@
    - Need to start outlining Activity API and Payment API.
 - Status update ad Market API Distributed Protocol Implementation specs
 
+Homework:
+- PR to do feasibility study of Market API to Brass Golem tunneling (poc implementation of Market API on top of Brass Golem protocol) 
+
 ## 12.3.2019 - Arch workshop 
 
 **Agenda:** 
