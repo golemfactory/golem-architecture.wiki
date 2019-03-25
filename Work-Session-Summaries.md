@@ -1,6 +1,7 @@
 ## 26.3.2019 - Arch workshop
 
 **Agenda:**
+- Share and review the current state of Golem Standards stub - agree next steps.
 - Backlog review 
 
 ## 22.3.2019 - Arch workshop
