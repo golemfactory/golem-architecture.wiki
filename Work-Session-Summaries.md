@@ -1,4 +1,4 @@
-## 4.4.2019 - Arch workshop - Activity API Kick-off
+## 4.4.2019 - Arch workshop - Activity API Alignment
 
 **Agenda:**
 - Invite Marek F. for alignment of first Activity API segment draft.
