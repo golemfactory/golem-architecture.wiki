@@ -1,7 +1,41 @@
+## 4.4.2019 - Arch workshop - Activity API Kick-off
+
+**Agenda:**
+- Invite Marek F. for alignment of first Activity API segment draft.
+
+## 2.4.2019 - Arch workshop - Activity API Kick-off
+
+**Agenda:**
+- Review artifacts created.
+- Review first Activity API segment draft. 
+
 ## 29.3.2019 - Arch workshop
 
 **Agenda:**
 - Align the "Task API" vs "Activity API scope" with PR and MF.
+
+**Outcomes**
+- We have reviewed the scopes of "Activity API" and its capability levels/segments:
+  - Control (start, abort, suspend, resume)
+  - Transport ("input", "output", streaming)
+  - State (GetState, GetUsage)
+  - Events (...ability to define, publish and subscribe to events raised by app hosted Provider...)
+  - Persist (dump, restore)
+- We have identified a concept of "ExeUnit" - a component instantiated by the Golem Provider daemon to run Activities on. The ExeUnit "hosts" the payload application, so that it runnable and controllable within Golem ecosystem. The ExeUnit needs an interface specification, and there needs to be correspondence between the Activity API segments and the ExeUnit interface segments.
+- Marek with Clay team have begun work on "Simple Task API" which specifies the interaction between the application hosted by a Golem daemon and the ExeUnit it is hosted in. 
+- We propose to progress work on Activity API, by following sequence:
+  - pick a capability segment, draft its scope and operations.
+  - define corresponding operations in ExeUnit interface.
+  - review impact of ExeUnit interface on the "Task API" concepts - and align/resolve discrepancies.
+
+Actions:
+1) Establish the BB05 Golem Activity Protocol building block document.
+  - Record the Activity API Capability segments.
+2) Review and agree the Activity state diagram.
+3) Pick the first capability segment and propose draft API operations as well as ExeUnit operations.
+4) Invite Marek F. to "even" Arch workshops for alignment
+
+
 
 ## 26.3.2019 - Arch workshop
 
