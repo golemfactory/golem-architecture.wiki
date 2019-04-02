@@ -9,6 +9,24 @@
 - Review artifacts created.
 - Review first Activity API segment draft. 
 
+**Outcomes:**
+- Concept of ExeScript - a simple sequential language to be executed on Provider Node on Requestor's request
+  - The ExeScript operations correspond to ExeUnit interface
+    - The definition/specification of an ExeUnit must include indication of how ExeScript commands are executed (what do they mean in context of the ExeUnit) 
+  - ExeScript commands:
+    - DEPLOY
+    - DESTROY
+    - START
+    - EXEC ???
+    - STOP
+    - PAUSE
+    - RESUME
+    - TRANSFER
+      - transfer is used to transfer data to/from Provider node (effectively ExeUnit)
+
+**Homework:**
+- MB Compile the notes and prepare for catch-up with MF on Thursday
+
 ## 29.3.2019 - Arch workshop
 
 **Agenda:**
