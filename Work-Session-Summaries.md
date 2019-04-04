@@ -1,3 +1,8 @@
+## 5.4.2019 - Arch workshop - Activity API Alignment
+
+**Agenda:**
+- Review Marek's notes on Simple Task API to get better understanding of it's scope - so that we can come up with better alignment.
+
 ## 4.4.2019 - Arch workshop - Activity API Alignment
 
 **Agenda:**
