@@ -7,11 +7,11 @@
 - We have generated 4 topics which would be relevant for Golem's future:
 1. Market API - Distributed Market Protocol implementation
 2. Golem-net with following requirements:
-  - Improve UX (1-port, muxing, relays...)
-  - Fame points (for using and contributing to libp2p)
+   - Improve UX (1-port, muxing, relays...)
+   - Fame points (for using and contributing to libp2p)
 3. Implementation of subsequent GU integrations/artifacts
-  - Gumpi
-  - Gromax
+   - Gumpi
+   - Gromax
 4. Rewrite GolemCLI in Rust and make it a platform for implementing facades for *APIs
    - Market API
    - others
