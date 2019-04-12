@@ -1,15 +1,24 @@
+## 17.4.2019 - Arch workshop - GolemCLI rebuild concept sharing (2)
+
+**Agenda:** 
+- Sharing of golemcli roadmap ([link](https://docs.google.com/document/d/1h1pUB-LT6YwozfqX9rAO7vrgzM5CaGGr9WsePeZ95C8/edit#)) with Ola
+
 ## 12.4.2019 - Arch workshop - GolemCLI rebuild concept sharing
 
 **Agenda:** 
 - Sharing of golemcli roadmap ([link](https://docs.google.com/document/d/1h1pUB-LT6YwozfqX9rAO7vrgzM5CaGGr9WsePeZ95C8/edit#))
-- Question: should Simple Task API be progressed at all?
+
+**Outcomes:**
+- Question: should Simple/Basic Task API be progressed at all?
   - It makes sense to develop this **changing assumptions** to:
     - Do not publish the Simple Task API openly but instead invite trusted integrators to have a play and then announce 3rd party integrators, and
     - ...work on SImple Task API having in mind it's compatibility with Activity APIs ExeScript (so that the Simple Task API integrations can still be plugged under generic Activity API model)
+    - Simple Task API can be published but only when we already have a stable plan to release the generic Activity API (and relevant SDK)
 
 - DevCon input proposal:
-  - Demo of GU integration and setup..
+  - Demo of GU integration and setup...
   - ...also involving the rust-golemcli
+
 
 ## 9.4.2019 - Arch workshop - Activity API Alignment
 
