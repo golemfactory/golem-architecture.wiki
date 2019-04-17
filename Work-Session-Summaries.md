@@ -1,9 +1,10 @@
 ## 23.4.2019 - Arch workshop - GolemCLI rebuild exec planning
 
 **Agenda:** 
-- Define initial execution plan for GolemCLI reimplementation:
+1) Define initial execution plan for GolemCLI reimplementation:
  - Owner, squad
  - iterations scoping, etc.
+2) Refine Golem reqs for Graphene (see below, outcomes from 17.4.)
 
 ## 17.4.2019 - Arch workshop - GolemCLI rebuild concept sharing (2)
 
@@ -22,6 +23,12 @@
 - DevCon input proposal:
   - Demo of GU integration and setup (...also involving the WASM execution env.?, rust-golemcli?)
   - WASM-related workshop
+
+- Golem requirements from Graphene (kickoff)
+  - First goal: run a "host direct" binary in Graphene-based ExeUnit (so that it is executed in SGX enclave) 
+  - Ultimate goal: run "normal" Docker container in SGX enclave:
+    - Issues today: Graphene uses glibc from x years ago, so it is impossible to launch "modern" images on graphene.
+    - It is difficult to upgrade grpahene to recent glibc, because of changes introduced in glibc
 
 ## 12.4.2019 - Arch workshop - GolemCLI rebuild concept sharing
 
