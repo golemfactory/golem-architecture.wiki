@@ -1,7 +1,27 @@
+## 23.4.2019 - Arch workshop - GolemCLI rebuild exec planning
+
+**Agenda:** 
+- Define initial execution plan for GolemCLI reimplementation:
+ - Owner, squad
+ - iterations scoping, etc.
+
 ## 17.4.2019 - Arch workshop - GolemCLI rebuild concept sharing (2)
 
 **Agenda:** 
 - Sharing of golemcli roadmap ([link](https://docs.google.com/document/d/1h1pUB-LT6YwozfqX9rAO7vrgzM5CaGGr9WsePeZ95C8/edit#)) with Ola
+
+**Outcomes:**
+- Question: should Simple/Basic Task API be progressed at all?
+  - The answer is: yes, this needs to be progressed, however the approach to "soft launch" needs to be deferred until strategic decisions on Golem's communication are made (June 2019).
+  - It would be helpful to work on Simple Task API having in mind it's compatibility with Activity APIs ExeScript (so that the Simple Task API integrations can still be plugged under generic Activity API model)
+
+- Question: Should the rust-golemcli be progressed and how?
+  - Yes, now requires execution plan, resourcing, methodology. Can/Should be started in parallel to Simple/Basic Task API.
+    Requires reiteration of GolemCLI scope and task defs.
+
+- DevCon input proposal:
+  - Demo of GU integration and setup (...also involving the WASM execution env.?, rust-golemcli?)
+  - WASM-related workshop
 
 ## 12.4.2019 - Arch workshop - GolemCLI rebuild concept sharing
 
@@ -12,7 +32,7 @@
 - Question: should Simple/Basic Task API be progressed at all?
   - It makes sense to develop this **changing assumptions** to:
     - Do not publish the Simple Task API openly but instead invite trusted integrators to have a play and then announce 3rd party integrators, and
-    - ...work on SImple Task API having in mind it's compatibility with Activity APIs ExeScript (so that the Simple Task API integrations can still be plugged under generic Activity API model)
+    - ...work on Simple Task API having in mind it's compatibility with Activity APIs ExeScript (so that the Simple Task API integrations can still be plugged under generic Activity API model)
     - Simple Task API can be published but only when we already have a stable plan to release the generic Activity API (and relevant SDK)
 
 - DevCon input proposal:
