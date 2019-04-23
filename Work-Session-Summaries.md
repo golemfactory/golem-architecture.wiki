@@ -1,3 +1,16 @@
+## 25.4.2019 - Arch workshop - Graphene requirements
+
+**Agenda:** 
+1) Define scope of workshop with ITL (with some prerequisites) so that as a result - a more specific set of Graphene requirements can be agreed. Prerequisites to be considered:
+    - Set the objective as "run arbitrary binary directly in SGX enclave"
+    - Probably expect some binary package format (so layout needs to be defined)
+    - Which platforms/ SGX versions/ OSes are feasible? 
+    - Batch vs interactive service execution - how each of these could look in enclave with Graphene?
+      - Attestation of enclave itself? Verification of outputs returned from enclave? Non-repudiation (esp. with external arbitrage)?
+      - Protected files?
+      - Network access?
+    - ...
+
 ## 23.4.2019 - Arch workshop - GolemCLI rebuild exec planning
 
 **Agenda:** 
@@ -13,6 +26,17 @@
 - MB to liaise with ŁG to convince to delegate R&D team representative(s) to rust-golemcli
 - PJ to sanction the rust-golemcli initiative kickoff with resources suggested in WBS
 
+
+- Golem reqs re. Graphene:
+  - Prepare scope of "requirement setting" session with ITL:
+    - Set the objective as "run arbitrary binary directly in SGX enclave"
+    - Probably expect some binary package format (so layout needs to be defined)
+    - Which platforms/ SGX versions/ OSes are feasible? 
+    - Batch vs interactive service execution - how each of these could look in enclave with Graphene?
+      - Attestation of enclave itself? Verification of outputs returned from enclave? Non-repudiation (esp. with external arbitrage)?
+      - Protected files?
+      - Network access?
+    - ...
 
 
 ## 17.4.2019 - Arch workshop - GolemCLI rebuild concept sharing (2)
