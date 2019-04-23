@@ -6,6 +6,15 @@
  - iterations scoping, etc.
 2) Refine Golem reqs for Graphene (see below, outcomes from 17.4.)
 
+**Outcomes:**
+- General comment on Golem Factory staff structure: would a "matrix structure" be more adequate to represent the org structure via the "skill pools" (Rust devs, Python devs, QA engineers, Analysts, Researchers) vs "work streams" (Brass support, Clay dev, GU dev, etc.)?
+ 
+- rust golemcli WBS created with draft plan for Phase 1 (https://docs.google.com/spreadsheets/d/1RGGj8ArXySmYVywczyXRAqiUrUlCA9VuhA81zGSUmiA/edit#gid=0)
+- MB to liaise with ŁG to convince to delegate R&D team representative(s) to rust-golemcli
+- PJ to sanction the rust-golemcli initiative kickoff with resources suggested in WBS
+
+
+
 ## 17.4.2019 - Arch workshop - GolemCLI rebuild concept sharing (2)
 
 **Agenda:** 
