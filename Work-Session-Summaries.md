@@ -1,3 +1,10 @@
+## 2.5.2019 - Arch workshop - SGX ExeUnit workshop
+
+**Agenda:** 
+- Prep-work for workshop with ITL
+- Need to have a rough understanding what an "SGX ExeUnit" should be capable of. Possibly expressed via ExeScript commands it supports - ITL should respond on how these commands are implemented.
+
+
 ## 25.4.2019 - Arch workshop - Graphene requirements
 
 **Agenda:** 
@@ -10,6 +17,33 @@
       - Protected files?
       - Network access?
     - ...
+
+**Outcomes:**
+
+1) Can Golem receive access to any existing concept documentation for:
+- Existing Graphene Roadmap, including:
+  - Protected files - the files are here: (https://github.com/golemfactory/golem-sgx/wiki)
+  - Secure Network - no concrete roadmap, there is an Intel-provided API for secure network operations (LG to digout the slidedeck???)
+
+2) It must be easy to deploy "things" in enclave
+  - A non-developer should be able to run his application in enclave (no additional steps, tools, manifests...)
+
+3) Graphene launch is very slow currently
+  - The launch of binary in enclave should be quick (how quick???)
+
+4) The problem of "forking"
+  - As to run an executable, one needs to provide a manifest, if this executable want to spawn another executable - it would need to provide the manifest for that other executable. 
+  - In theory it should be possible to apply the "root manifest" to whole process hierarchy...
+  - The problem of "shared memory"  
+
+5) Platform
+  a) Graphene is able to execute Linux executables in SGX enclaves
+  b) It is a target for Graphene to be able to run Linux executables with WIndows as a host OS
+  c) Graphene does not intend to enable running other OS' binaries... (ie. there is room for other projects)
+
+**Homework:**
+
+MB: Prepare a draft of "Invite" to be sent to ITL and share for review.
 
 ## 23.4.2019 - Arch workshop - GolemCLI rebuild exec planning
 
