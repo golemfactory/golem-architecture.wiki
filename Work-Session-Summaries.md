@@ -1,4 +1,4 @@
-## 9.5.2019 - Arch workshop - Prepare for ITL discussion
+## 10.5.2019 - Arch workshop - Prepare for ITL discussion
 
 **Agenda:** 
 - Review all input and content for discussion on Graphene requirements to ITL
@@ -26,6 +26,7 @@
 - MB: To draw generic ActivityAPI illustrating the basic flow of ExeScript (DEPLOY/START/TRANSFER/DESTROY)
 - MB: To design a sequence diagram illustrating the components/modules in SGX-enabled ExeUnit, to indicate the key operations and highlight how they would work in SGX/Graphene context -> this shall become input/pre-req for discussion with ITL On Graphene requirements
 - MB: Prepare a draft of "Invite" to be sent to ITL and share for review.
+- MB: Run the current GolemCLI reimplementation (need to switch to gcc build toolset?)
  
 
 ## 25.4.2019 - Arch workshop - Graphene requirements
