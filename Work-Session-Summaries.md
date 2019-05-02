@@ -2,6 +2,7 @@
 
 **Agenda:** 
 - Review all input and content for discussion on Graphene requirements to ITL
+- Need to agree the approach to containered app 'standard layout' - do we include Clay team in this (as it already is on simple task api wbs), or do we do it ourselves separately? 
 
 
 ## 2.5.2019 - Arch workshop - SGX ExeUnit workshop
