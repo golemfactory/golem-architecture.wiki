@@ -1,3 +1,9 @@
+## 9.5.2019 - Arch workshop - Prepare for ITL discussion
+
+**Agenda:** 
+- Review all input and content for discussion on Graphene requirements to ITL
+
+
 ## 2.5.2019 - Arch workshop - SGX ExeUnit workshop
 
 **Agenda:** 
