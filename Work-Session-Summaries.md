@@ -23,11 +23,11 @@
   - Batches of ExeScript commands return collections of Results of subsequent commands in batch.
 
 **Homework:**
-- MB: To integrate above comments into the ActivityAPI specs doc
-- MB: To draw generic ActivityAPI illustrating the basic flow of ExeScript (DEPLOY/START/TRANSFER/DESTROY)
+- MB: (done) To integrate above comments into the ActivityAPI specs doc
+- MB: (done) To draw generic ActivityAPI illustrating the basic flow of ExeScript (DEPLOY/START/TRANSFER/DESTROY)
 - MB: To design a sequence diagram illustrating the components/modules in SGX-enabled ExeUnit, to indicate the key operations and highlight how they would work in SGX/Graphene context -> this shall become input/pre-req for discussion with ITL On Graphene requirements
 - MB: Prepare a draft of "Invite" to be sent to ITL and share for review.
-- MB: Run the current GolemCLI reimplementation (need to switch to gcc build toolset?)
+- MB: (done) Run the current GolemCLI reimplementation (need to switch to gcc build toolset?)
  
 
 ## 25.4.2019 - Arch workshop - Graphene requirements
