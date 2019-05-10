@@ -1,9 +1,29 @@
+## 14.5.2019 - Arch workshop - 
+
+**Agenda:**
+- Discuss further task breakdown of golem-client work (+Ola & Paula)
+- Review updates for input and content for discussion on Graphene reqs with ITL
+
 ## 10.5.2019 - Arch workshop - Prepare for ITL discussion
 
 **Agenda:** 
 - Review all input and content for discussion on Graphene requirements to ITL
 - Need to agree the approach to containered app 'standard layout' - do we include Clay team in this (as it already is on simple task api wbs), or do we do it ourselves separately? 
 
+**Outcomes**
+Notes ad ActivityAPI:
+- DESTROY should actually be a DestroyActivity() operation. 
+- All others can be in ExeScript (and thus will remain confidential in Activity API scenario)
+- Use colour coding to indicate encrypted vs nonencrypted messages are sent in SQG sequence diagram
+- Refine the sequence diagrams to reflect the discussions (and example table in doc)
+- Refine the example table in doc (how commands are implemented in ExeUnit samples)
+
+Some more fundamental reqs/assumptions on SGX-enabled ExeUnit:
+1) We expect that the ExeUnit must be capable of providing confidential communication between 
+
+**Homework:**
+- MB: Integrate the comments into docs (Activity API and SGX exeunit)
+- MB: Prepare a draft of "Invite" to be sent to ITL and share for review.
 
 ## 2.5.2019 - Arch workshop - SGX ExeUnit workshop
 
