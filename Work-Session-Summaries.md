@@ -12,11 +12,12 @@
 
 **Outcomes**
 Notes ad ActivityAPI:
-- DESTROY should actually be a DestroyActivity() operation. 
-- All others can be in ExeScript (and thus will remain confidential in Activity API scenario)
-- Use colour coding to indicate encrypted vs nonencrypted messages are sent in SQG sequence diagram
-- Refine the sequence diagrams to reflect the discussions (and example table in doc)
-- Refine the example table in doc (how commands are implemented in ExeUnit samples)
+- (done) DESTROY should actually be a DestroyActivity() operation. 
+- (done) All others can be in ExeScript (and thus will remain confidential in Activity API scenario)
+- (done) Refine the generic sequence diagram to reflect the discussions
+- Refine the SGX sequence diagram to reflect the discussions (and example table in doc)
+  - Use colour coding to indicate encrypted vs nonencrypted messages are sent in SGX sequence diagram
+- (done) Refine the example table in doc (how commands are implemented in ExeUnit samples)
 
 Some more fundamental reqs/assumptions on SGX-enabled ExeUnit:
 1) We expect that the ExeUnit must be capable of providing confidential communication between 
