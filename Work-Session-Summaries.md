@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Discuss further task breakdown of golem-client work (+Ola & Paula)
+- Consider short- and long-term responses to Reddit: https://www.reddit.com/r/GolemProject/comments/bn3q9b/question_for_team  
 - Review updates for input and content for discussion on Graphene reqs with ITL
 
 ## 10.5.2019 - Arch workshop - Prepare for ITL discussion
