@@ -16,7 +16,7 @@ Notes ad ActivityAPI:
 - (done) DESTROY should actually be a DestroyActivity() operation. 
 - (done) All others can be in ExeScript (and thus will remain confidential in Activity API scenario)
 - (done) Refine the generic sequence diagram to reflect the discussions
-- Refine the SGX sequence diagram to reflect the discussions (and example table in doc)
+- (done) Refine the SGX sequence diagram to reflect the discussions (and example table in doc)
   - Use colour coding to indicate encrypted vs nonencrypted messages are sent in SGX sequence diagram
 - (done) Refine the example table in doc (how commands are implemented in ExeUnit samples)
 
