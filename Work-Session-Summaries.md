@@ -1,3 +1,10 @@
+## 24.5.2019 - Arch workshop - 
+
+## 21.5.2019 - Arch workshop - Activity API - TRANSFER
+
+**Agenda:**
+- Discuss TRANSFER operation in context of all ExeUnit types.
+
 ## 14.5.2019 - Arch workshop - 
 
 **Agenda:**
@@ -13,6 +20,8 @@
   1. (PJ+AS): To give heads-up of the golem-client initiative and intent to provide staffing assembled from existing teams, on best-effort basis (communicate on 22.05.)
   2. (MB): (After the announcement mentioned in 1.) To turn to individual teams with a "Request" for x-amount of people resources of specific profiles, either full-time or part-time
 
+**Homework:**
+- MB: Sendout the ITL invite for review
 
 ## 10.5.2019 - Arch workshop - Prepare for ITL discussion
 
@@ -30,11 +39,11 @@ Notes ad ActivityAPI:
 - (done) Refine the example table in doc (how commands are implemented in ExeUnit samples)
 
 Some more fundamental reqs/assumptions on SGX-enabled ExeUnit:
-1) We expect that the ExeUnit must be capable of providing confidential communication between 
+1) We expect that the ExeUnit must be capable of providing confidential communication between Requestor and Provider 
 
 **Homework:**
-- MB: Integrate the comments into docs (Activity API and SGX exeunit)
-- MB: Prepare a draft of "Invite" to be sent to ITL and share for review.
+- MB: (done) Integrate the comments into docs (Activity API and SGX exeunit)
+- MB: (done) Prepare a draft of "Invite" to be sent to ITL and share for review.
 
 ## 2.5.2019 - Arch workshop - SGX ExeUnit workshop
 
