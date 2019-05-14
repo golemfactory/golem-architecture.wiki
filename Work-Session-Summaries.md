@@ -5,6 +5,15 @@
 - Consider short- and long-term responses to Reddit: https://www.reddit.com/r/GolemProject/comments/bn3q9b/question_for_team  
 - Review updates for input and content for discussion on Graphene reqs with ITL
 
+**Outcomes:**
+- On providing "resources" for the golem-client prototype - possible models:
+  a. Assign various team-members on part-time, but indefinitely (suitable for undefined, research tasks)
+  b. Assign various team members on full-time, for individual tasks (optimal for well-defined tasks)
+
+  1. (PJ+AS): To give heads-up of the golem-client initiative and intent to provide staffing assembled from existing teams, on best-effort basis (communicate on 22.05.)
+  2. (MB): (After the announcement mentioned in 1.) To turn to individual teams with a "Request" for x-amount of people resources of specific profiles, either full-time or part-time
+
+
 ## 10.5.2019 - Arch workshop - Prepare for ITL discussion
 
 **Agenda:** 
