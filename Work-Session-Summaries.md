@@ -3,6 +3,10 @@
 ## 21.5.2019 - Arch workshop - Activity API - TRANSFER
 
 **Agenda:**
+- (added by PCh on behalf of @v and @reqc) Consider mid-term goals (1/2 y) for Architecture
+   - devcon workshop GU
+   - golem-client
+   - how to cooperate with other streams of work
 - Consider impact of golem-client MarketAPI facade on Gollem Brass and golemapp.py.
 - Discuss TRANSFER operation in context of all ExeUnit types.
 
