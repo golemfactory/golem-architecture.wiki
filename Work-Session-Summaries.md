@@ -3,6 +3,7 @@
 ## 21.5.2019 - Arch workshop - Activity API - TRANSFER
 
 **Agenda:**
+- Consider impact of golem-client MarketAPI facade on Gollem Brass and golemapp.py.
 - Discuss TRANSFER operation in context of all ExeUnit types.
 
 ## 14.5.2019 - Arch workshop - 
