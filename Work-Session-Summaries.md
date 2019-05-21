@@ -1,5 +1,10 @@
 ## 24.5.2019 - Arch workshop - 
 
+**Agenda:**
+- Focus on transcoding scenario and talk-through the implementation aspects on Market API and Activity API.
+  - Consider esp. the TRANSFER operation
+- Discuss TRANSFER operation in context of all ExeUnit types.
+
 ## 21.5.2019 - Arch workshop - Activity API - TRANSFER
 
 **Agenda:**
@@ -7,8 +12,21 @@
    - devcon workshop GU
    - golem-client
    - how to cooperate with other streams of work
-- Consider impact of golem-client MarketAPI facade on Gollem Brass and golemapp.py.
-- Discuss TRANSFER operation in context of all ExeUnit types.
+- (done offline) Consider impact of golem-client MarketAPI facade on Golem Brass and golemapp.py.
+
+**Outcomes:**
+- Ad. sample use case selection:
+  - Restated objectives/conditions of golem-client:
+    - To demonstrate full scenario (Market API, Activity API, Payment API)
+    - Must not extend Brass Provider
+      - Use-case limited to batch processing
+    - Must not be Blender...
+  - *Transcoding seems the best scenario* 
+  - Other cases considered:
+    - Dask - this would best work in interactive service model
+    - Golem Continuous Integration - would imply security issues (as requires privileges to run docker within docker...)
+    - GROMACS - requires clustered providers 
+    - Machine Learning (eg. TensorFlow)
 
 ## 14.5.2019 - Arch workshop - 
 
