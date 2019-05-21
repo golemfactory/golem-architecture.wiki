@@ -17,15 +17,20 @@ Below are links to the (drafts) of various documents specifying Golem 2.0 archit
 * [Golem Demand & Offer Specification Language](https://drive.google.com/open?id=1tzMrhdBr9wiUXtSn1JO18MmIiP31dkMakdjStnF3eZY)
 
 ### [BB03] Golem Computing Resource Standards
-* [Golem Computing Resource Standards Framework](https://drive.google.com/open?id=1CPGNZBPjNydbFFc-Vul9HeSVYwPTJJ3i8i9-VqUxwDQ)
+* [Golem Computing Resource Standards Framework](https://github.com/golemfactory/golem-architecture/tree/draft/standards)
 
 ### [BB04] Golem Market Protocol
 * [Golem Market API Specification](https://drive.google.com/open?id=1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)
 * [Demand&Offer Matching - Problem Statement](https://drive.google.com/open?id=1yTupuRsN9DKVrK1TPhM6dBxKCAPk0wCB8KxRf57ZkV4)
 * (In Progress) Golem Market Distributed Protocol Implementation Specs
 
+### [BB05] Golem Activity Protocol
+* [Golem Activity API Specification](https://docs.google.com/document/d/1BXaN32ediXdBHljEApmznSfbuudTU8TmvOmHKl0gmQM/edit?usp=sharing) (in progress)
+
+### [BB06] Golem Host
+* [Golem-client Evolution Roadmap](https://docs.google.com/document/d/1h1pUB-LT6YwozfqX9rAO7vrgzM5CaGGr9WsePeZ95C8/edit?usp=sharing)
+
 ### Building Block candidates
-* Golem Activity API
 * Golem Onboarding API
 * Golem Payment API
 * SGX-graphene-ng execution stack
