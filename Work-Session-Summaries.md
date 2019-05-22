@@ -1,3 +1,10 @@
+Dangling topic (PCh): 
+- (added by PCh on behalf of @v and @reqc) Consider mid-term goals (1/2 y) for Architecture
+   - devcon workshop GU
+   - golem-client
+   - how to cooperate with other streams of work
+- refresh contents and fill descriptions in architecture column https://trello.com/b/N8peqJmJ/mid-term-goals-copy
+
 ## 24.5.2019 - Arch workshop - 
 
 **Agenda:**
@@ -8,10 +15,6 @@
 ## 21.5.2019 - Arch workshop - Activity API - TRANSFER
 
 **Agenda:**
-- (added by PCh on behalf of @v and @reqc) Consider mid-term goals (1/2 y) for Architecture
-   - devcon workshop GU
-   - golem-client
-   - how to cooperate with other streams of work
 - (done offline) Consider impact of golem-client MarketAPI facade on Golem Brass and golemapp.py.
 
 **Outcomes:**
