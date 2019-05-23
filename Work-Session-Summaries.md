@@ -12,6 +12,14 @@ Dangling topic (PCh):
   - Consider esp. the TRANSFER operation
 - Discuss TRANSFER operation in context of all ExeUnit types.
 
+**Outcomes:**
+- Created PoC sample Demand/Offer for the golem-client scenario 
+  - MB to adjust the transcoding.md sample scenario and upload to repo
+- Discussed the ActivityAPI concepts
+- Considered the implementation of TRANSFER operation (in generic context)
+  - MB to prepare sequence diagrams for TRANSFER based on examples created during session.
+
+
 ## 21.5.2019 - Arch workshop - Activity API - TRANSFER
 
 **Agenda:**
