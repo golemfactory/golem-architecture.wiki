@@ -5,7 +5,7 @@ Dangling topic (PCh):
    - how to cooperate with other streams of work
 - refresh contents and fill descriptions in architecture column https://trello.com/b/N8peqJmJ/mid-term-goals-copy
 
-## 24.5.2019 - Arch workshop - 
+## 23.5.2019 - Arch workshop - 
 
 **Agenda:**
 - Focus on transcoding scenario and talk-through the implementation aspects on Market API and Activity API.
