@@ -1,9 +1,10 @@
-Dangling topic (PCh): 
-- (added by PCh on behalf of @v and @reqc) Consider mid-term goals (1/2 y) for Architecture
+## 28.5.2019 - Arch workshop - Activity API spec 
+
+- (added by PCh on behalf of @v and @reqc) Consider mid-term goals (till end of 2019) for Architecture
    - devcon workshop GU
    - golem-client
    - how to cooperate with other streams of work
-- refresh contents and fill descriptions in architecture column https://trello.com/b/N8peqJmJ/mid-term-goals-copy
+- Continue with remaining bits of Activity API spec.
 
 ## 23.5.2019 - Arch workshop - 
 
@@ -11,6 +12,9 @@ Dangling topic (PCh):
 - Focus on transcoding scenario and talk-through the implementation aspects on Market API and Activity API.
   - Consider esp. the TRANSFER operation
 - Discuss TRANSFER operation in context of all ExeUnit types.
+- refresh contents and fill descriptions in architecture column https://trello.com/b/N8peqJmJ/mid-term-goals-copy
+
+
 
 **Outcomes:**
 - Created PoC sample Demand/Offer for the golem-client scenario 
