@@ -1,10 +1,11 @@
 ## 28.5.2019 - Arch workshop - Activity API spec 
 
+- Review TRANSFER command description and questions.
+- Continue with remaining bits of Activity API spec.
 - (added by PCh on behalf of @v and @reqc) Consider mid-term goals (till end of 2019) for Architecture
    - devcon workshop GU
    - golem-client
    - how to cooperate with other streams of work
-- Continue with remaining bits of Activity API spec.
 
 ## 23.5.2019 - Arch workshop - 
 
