@@ -1,3 +1,8 @@
+## 30.5.2019 - Arch workshop - Activity API spec cont
+
+- Review the Activity API REST draft.
+- Continue with remaining bits of Activity API spec.
+
 ## 28.5.2019 - Arch workshop - Activity API spec 
 
 - Walkthrough the implementation and clarification questions re golem-client - Market REST API.
@@ -12,6 +17,9 @@
 - Ad. golem-client prototype - to be delivered by 3rd June:
   - updated, stable swagger of Market REST API
   - a working mock-up of basic Market API scenario (ie. mock of Market API and set of sample, illustrative API requests)
+
+**Homework:**
+- MB: To come up with Activity REST API draft (for 'Control' segment) - including the ExeScript command JSON
 
 ## 23.5.2019 - Arch workshop - 
 
