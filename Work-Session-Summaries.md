@@ -1,11 +1,17 @@
 ## 28.5.2019 - Arch workshop - Activity API spec 
 
+- Walkthrough the implementation and clarification questions re golem-client - Market REST API.
 - Review TRANSFER command description and questions.
 - Continue with remaining bits of Activity API spec.
 - (added by PCh on behalf of @v and @reqc) Consider mid-term goals (till end of 2019) for Architecture
    - devcon workshop GU
    - golem-client
    - how to cooperate with other streams of work
+
+**Outcomes:**
+- Ad. golem-client prototype - to be delivered by 3rd June:
+  - updated, stable swagger of Market REST API
+  - a working mock-up of basic Market API scenario (ie. mock of Market API and set of sample, illustrative API requests)
 
 ## 23.5.2019 - Arch workshop - 
 
