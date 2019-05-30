@@ -1,7 +1,22 @@
+## 4.6.2019 - Arch workshop - 
+
+- Review golem-client status - expected to have some working mock, so that a sample .NET Core client can be generated for the purposes of Market API demo.
+- Continue with remaining bits of Activity API spec.
+
 ## 30.5.2019 - Arch workshop - Activity API spec cont
 
 - Review the Activity API REST draft.
+- Discuss possible strategies of communication of Golem NG to community and devs.
 - Continue with remaining bits of Activity API spec.
+
+**Outcomes:**
+- The golem-client prototype (of Market/Activity API) which illustrates Demand/Offers, Market/Activity API scenarios plugged into Brass Golem Mainnet - should be a trigger of organized communication of "Architectural artifacts"
+  - Shortly before the "reveal" of the poc, there should be a sequence of 'blogposts'??? prepping-up for the "reveal"
+  - After the "reveal" of poc - publishing of BBxx artifacts should follow.
+
+**Homework:**
+- MB : update the Activity REST API draft with comments.
+- MB : split the Work Session Summaries into Quarters.
 
 ## 28.5.2019 - Arch workshop - Activity API spec 
 
