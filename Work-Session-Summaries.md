@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Review golem-client status - stable REST API (swagger) expected. Review outcomes of Windows compilation attempts.
+- Continue with remaining bits of Activity API spec.
 
 ## 4.6.2019 - Arch workshop - 
 
@@ -13,6 +14,7 @@
 - Discussed the term Agreements and Online Availability SLA ideas.
 
 **Homework:**
+- MB : update the Activity REST API draft with comments.
 - MB : Build https://github.com/golemfactory/golem-market 
      : requires sqlite static lib (check github repo of Rusqlite)
      : Generate and run C# client (use tests as included in golem_market_api)
@@ -31,8 +33,7 @@
   - After the "reveal" of poc - publishing of BBxx artifacts should follow.
 
 **Homework:**
-- MB : update the Activity REST API draft with comments.
-- MB : split the Work Session Summaries into Quarters.
+- (done) MB : split the Work Session Summaries into Quarters.
 
 ## 28.5.2019 - Arch workshop - Activity API spec 
 
