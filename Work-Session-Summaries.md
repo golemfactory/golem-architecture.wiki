@@ -3,6 +3,17 @@
 - Review golem-client status - expected to have some working mock, so that a sample .NET Core client can be generated for the purposes of Market API demo.
 - Continue with remaining bits of Activity API spec.
 
+**Outcomes** 
+- Reviewed the Market API mock REST/swagger.
+- Discussed the term Agreements and Online Availability SLA ideas.
+
+**Homework:**
+- MB : Build https://github.com/golemfactory/golem-market 
+     : requires sqlite static lib (check github repo of Rusqlite)
+     : Generate and run C# client (use tests as included in golem_market_api)
+       - Note the demo app also needs to generate sample offer and pass it to mock
+- MB : Consider the term Agreements and Availability SLA ideas - prepare samples of relevant properties.
+
 ## 30.5.2019 - Arch workshop - Activity API spec cont
 
 - Review the Activity API REST draft.
