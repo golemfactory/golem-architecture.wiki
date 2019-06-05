@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Review golem-client status - stable REST API (swagger) expected. Review outcomes of Windows compilation attempts.
+  - Request: in the Market API mock - implement Demand and Offer body as combination of properties and constraints.
 - Continue with remaining bits of Activity API spec.
 
 ## 4.6.2019 - Arch workshop - 
