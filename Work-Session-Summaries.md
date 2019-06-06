@@ -1,9 +1,32 @@
+## 18.6.2019 - Arch workshop - Payment API kick-off
+**Agenda:**
+- Kick-off Payment API - define scope, list operations
+
+## 13.6.2019 - Arch workshop - Activity API -> Golem Brass
+**Agenda:**
+- Activity API -> Golem Brass operations - make a indicative note
+
+## 12.6.2019 - Weekly Demo - Market API
+**Agenda:**
+- Demonstrate sample simple req app operating on Market API mock.
+-  
+
 ## 6.6.2019 - Arch workshop - 
 
 **Agenda:**
 - Review golem-client status - stable REST API (swagger) expected. Review outcomes of Windows compilation attempts.
   - Request: in the Market API mock - implement Demand and Offer body as combination of properties and constraints.
 - Continue with remaining bits of Activity API spec.
+
+**Outcomes:**
+- Ad. market api mock:
+  - Make all 'properties' fields - objects
+  - Update swagger
+  - Flow to be demoed:
+    - Subcribe Demand, Collect (offers), Create Proposal, CreateAgreement, ApproveAgreement
+
+**Homework:**
+- MB : stabilize the Activity API specs doc
 
 ## 4.6.2019 - Arch workshop - 
 
