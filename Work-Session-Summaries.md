@@ -6,6 +6,14 @@
 **Agenda:**
 - Activity API -> Golem Brass operations - make a indicative note
 
+**Outcomes:**
+- Market/Activity/Payment API -> Brass Golem messages translation notes: (https://docs.google.com/document/d/1WFC-SNaD8LQfm2h_YgpH4zHFmyFAmwAr0dHurm3uGaE/edit?usp=sharing)
+
+**Homework:**
+- MB: synchronize ActivityAPI REST swagger def with specs doc (add Collect)
+- MB: extract Activity API swagger and publish in repo (golem-client) - create branch: feature/golem-apis-poc 
+- PR: refactor golem-market mock to merge into golem-client
+
 ## 12.6.2019 - Weekly Demo - Market API
 **Agenda:**
 - Demonstrate sample simple req app operating on Market API mock.
