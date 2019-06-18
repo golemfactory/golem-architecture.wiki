@@ -1,6 +1,22 @@
-## 18.6.2019 - Arch workshop - Payment API kick-off
+## 26.6.2019 - Arch presentation - Activity API Intro
+**Agenda:**
+- Activity API overview session in front of a broader audience
+
+## 25.6.2019 - Arch workshop - Payment API kick-off
 **Agenda:**
 - Kick-off Payment API - define scope, list operations
+
+## 18.6.2019 - Arch workshop - DevCon5 session proposals
+**Outcomes:**
+- Idea for a Dev workshop to demonstrate:
+  - "Deploy your own distributed application on Golem MainNet (alternatively: TestNet) to acquire GNT tokens" ;)
+  - Topic and abstract required by Friday 21.06. ...
+
+**Homework:**
+- PCh: to propose draft of topic & abstract of "Deploy app on Golem Unlimited and earn crypto".
+- MB: to review, translate and provide feedback.
+- PR: to propose draft of topic & abstract on "Security aspects of Golem generic architecture"
+
 
 ## 13.6.2019 - Arch workshop - Activity API -> Golem Brass
 **Agenda:**
