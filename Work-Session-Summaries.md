@@ -16,7 +16,7 @@
 - PCh: to propose draft of topic & abstract of "Deploy app on Golem Unlimited and earn crypto".
 - MB: to review, translate and provide feedback.
 - PR: to propose draft of topic & abstract on "Security aspects of Golem generic architecture"
-
+- All: consider the sample app choice for the "Deploy app" workshop
 
 ## 13.6.2019 - Arch workshop - Activity API -> Golem Brass
 **Agenda:**
