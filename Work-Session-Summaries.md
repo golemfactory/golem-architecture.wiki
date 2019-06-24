@@ -4,6 +4,7 @@
 
 ## 25.6.2019 - Arch workshop - Payment API kick-off
 **Agenda:**
+- Reschedule the Activity API Intro session
 - Kick-off Payment API - define scope, list operations
 
 ## 18.6.2019 - Arch workshop - DevCon5 session proposals
