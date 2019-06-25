@@ -12,6 +12,13 @@
 - Reschedule the Activity API Intro session
 - Review the open strands, update trellos and review of code repos
 
+**Outcomes:**
+- PR preparing golem-client for production release (golem-client 0.1)
+- PR integrating market api mock (from golem-market) into golem-client
+  - prepare bootstrap for Requestor & Provider trait APIs, which can then be handed over to others to fill with implementation
+- PR watching SimpleTaskAPI to observe the implementation of Docker generic environment - when ready this shall be adapted to be the provider for the Sample Apps (eg. transcoding)
+
+
 ## 18.6.2019 - Arch workshop - DevCon5 session proposals
 **Outcomes:**
 - Idea for a Dev workshop to demonstrate:
