@@ -1,11 +1,16 @@
-## 26.6.2019 - Arch presentation - Activity API Intro
+## 10.7.2019 - Arch presentation - Activity API Intro
 **Agenda:**
-- Activity API overview session in front of a broader audience
+- Activity API overview session in front of a broader audience (Shifted from 26.06.)
 
-## 25.6.2019 - Arch workshop - Payment API kick-off
+## 27.6.2019 - Arch workshop - Payment API kick-off
+**Agenda:**
+- Plan the activities for holidays (as 5 weeks are upcoming with incomplete quorum)
+- Kick-off Payment API - define scope, list operations
+
+## 25.6.2019 - Arch workshop - Inventory of open items
 **Agenda:**
 - Reschedule the Activity API Intro session
-- Kick-off Payment API - define scope, list operations
+- Review the open strands, update trellos and review of code repos
 
 ## 18.6.2019 - Arch workshop - DevCon5 session proposals
 **Outcomes:**
