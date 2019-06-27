@@ -13,6 +13,7 @@
 **Outcomes:**
 - PR away on holidays for 2 weeks
 - MB+PCh keep pushing for Payment API draft
+  - Payment API should imply some standards of payment mechanism, ie. Payment transaction must indicate invoice id or activity id. 
 - MB+PCh - we don't think we should talk to ITL without PR
 - PR is expected to leave the refactored golem-client 0.2 with market api facade integrated. Could PCh try to keep going?
 
