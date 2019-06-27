@@ -2,10 +2,19 @@
 **Agenda:**
 - Activity API overview session in front of a broader audience (Shifted from 26.06.)
 
-## 27.6.2019 - Arch workshop - Payment API kick-off
+## 02.07.2019 - Arch workshop - Payment API kick-off
+**Agenda:**
+- Kick-off Payment API - define scope, list operations
+
+## 27.6.2019 - Arch workshop - Plan for summer
 **Agenda:**
 - Plan the activities for holidays (as 5 weeks are upcoming with incomplete quorum)
-- Kick-off Payment API - define scope, list operations
+
+**Outcomes:**
+- PR away on holidays for 2 weeks
+- MB+PCh keep pushing for Payment API draft
+- MB+PCh - we don't think we should talk to ITL without PR
+- PR is expected to leave the refactored golem-client 0.2 with market api facade integrated. Could PCh try to keep going?
 
 ## 25.6.2019 - Arch workshop - Inventory of open items
 **Agenda:**
