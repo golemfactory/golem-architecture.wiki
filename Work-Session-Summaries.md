@@ -2,9 +2,17 @@
 **Agenda:**
 - Activity API overview session in front of a broader audience (Shifted from 26.06.)
 
-## 02.07.2019 - Arch workshop - Payment API kick-off
+## 05.07.2019 - Arch workshop - Licensing in Golem architecture
 **Agenda:**
-- Kick-off Payment API - define scope, list operations
+- AS, LG to join and debate licenses and their impact on Golem architecture.
+
+## 02.07.2019 - Arch workshop - Devcon 5 workshop planning
+**Agenda:**
+- Review devcon 5 abstract proposals
+
+**Outcomes:**
+- MB/PCh to review and update abstract proposals
+- MB to prepare bio input
 
 ## 27.6.2019 - Arch workshop - Plan for summer
 **Agenda:**
