@@ -1,3 +1,11 @@
+## 11.7.2019 - Arch workshop - Licensing API Follow-up
+**Agenda:**
+- Follow-up of Licensing API discussion
+
+## 10.7.2019 - Arch workshop - Payment API Kickoff
+**Agenda:**
+- Capture fundamental concepts of Payment API
+
 ## 10.7.2019 - Arch presentation - Activity API Intro
 **Agenda:**
 - Activity API overview session in front of a broader audience (Shifted from 26.06.)
