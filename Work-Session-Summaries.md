@@ -14,6 +14,9 @@
 **Agenda:**
 - AS, LG to join and debate licenses and their impact on Golem architecture.
 
+**Outcomes:**
+- Notes in (https://docs.google.com/document/d/1Jb0tnPbiANm17duAiV3K83un9rCWI5JlxQ-eGdWsUYM/edit#)
+
 ## 02.07.2019 - Arch workshop - Devcon 5 workshop planning
 **Agenda:**
 - Review devcon 5 abstract proposals
