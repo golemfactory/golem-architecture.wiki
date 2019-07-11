@@ -6,6 +6,9 @@
 **Agenda:**
 - Capture fundamental concepts of Payment API
 
+**Outcomes:**
+- Notes: https://drive.google.com/open?id=1GsbMGEduO1toTXW4oxitgeTCSfAI-ZL0fklGBr3LnT4 
+
 ## 10.7.2019 - Arch presentation - Activity API Intro
 **Agenda:**
 - Activity API overview session in front of a broader audience (Shifted from 26.06.)
