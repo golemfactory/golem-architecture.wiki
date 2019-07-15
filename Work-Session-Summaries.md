@@ -1,13 +1,26 @@
-## 11.7.2019 - Arch workshop - Licensing API Follow-up
+
+IMPORTANT thoughts to cover re. Market API:
+- OfferId vs OfferProposalId vs AgreementId - OfferId does not uniquely identify Proposal/Agreement!
+  - A single Offer can arrive as a match to multiple Demands to a single Requestor (in more than one Subscription)
+  - ...therefore OfferId is not sufficient in call to CreateAgreement()
+    - we either need SubscriptionId as context parameter in CreateAgreement() or
+    - we add DemandId as parameter in CreateAgreement() or
+    - we add another, additional ProposalId (separate from DemandId and OfferId which we need to add also to the API model) 
+
+## 16.7.2019 - Arch workshop - Licensing API Follow-up
 **Agenda:**
 - Follow-up of Licensing API discussion
 
-## 10.7.2019 - Arch workshop - Payment API Kickoff
+## 11.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
 - Capture fundamental concepts of Payment API
 
 **Outcomes:**
 - Notes: https://drive.google.com/open?id=1GsbMGEduO1toTXW4oxitgeTCSfAI-ZL0fklGBr3LnT4 
+
+## 10.7.2019 - Arch workshop - Payment API Kickoff
+**Agenda:**
+- Capture fundamental concepts of Payment API
 
 ## 10.7.2019 - Arch presentation - Activity API Intro
 **Agenda:**
