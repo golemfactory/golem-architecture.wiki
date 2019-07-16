@@ -1,15 +1,17 @@
-
-IMPORTANT thoughts to cover re. Market API:
-- OfferId vs OfferProposalId vs AgreementId - OfferId does not uniquely identify Proposal/Agreement!
-  - A single Offer can arrive as a match to multiple Demands to a single Requestor (in more than one Subscription)
-  - ...therefore OfferId is not sufficient in call to CreateAgreement()
-    - we either need SubscriptionId as context parameter in CreateAgreement() or
-    - we add DemandId as parameter in CreateAgreement() or
-    - we add another, additional ProposalId (separate from DemandId and OfferId which we need to add also to the API model) 
+## 17.7.2019 - Arch workshop - Payment API Continued
+**Agenda:**
+- Follow-up on Payment API
 
 ## 16.7.2019 - Arch workshop - Licensing API Follow-up
 **Agenda:**
 - Follow-up of Licensing API discussion
+
+**Outcomes:**
+- We do not intend to implement any API. Instead we should consider and propose licensing mechanism patterns and illustrate them as recommendations.
+
+**Homework:**
+- MB: To add "Golem protocol interactions with licenses" into Licensing Patterns doc
+- MB: To add License implementation examples to Licensing Patterns doc
 
 ## 11.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
