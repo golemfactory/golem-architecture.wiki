@@ -1,6 +1,19 @@
+## 23.7.2019 - Arch workshop - Payment API Continued
+**Agenda:**
+- Follow-up on Payment API
+
 ## 18.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
 - Follow-up on Payment API
+
+**Outcomes:**
+- Updated Payment API specs draft
+
+**Homework:**
+- MB: Add content to Payment API docs (as per TODOs)
+- MB: To add "Golem protocol interactions with licenses" into Licensing Patterns doc
+- MB: To add License implementation examples to Licensing Patterns doc
+
 
 ## 16.7.2019 - Arch workshop - Licensing API Follow-up
 **Agenda:**
