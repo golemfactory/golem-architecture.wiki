@@ -1,4 +1,4 @@
-## 23.7.2019 - Arch workshop - Payment API Continued
+## 25.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
 - Follow-up on Payment API
 
