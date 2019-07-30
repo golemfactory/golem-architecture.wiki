@@ -1,3 +1,29 @@
+## 7.8.2019 - Arch workshop - Graphene workshop
+**Agenda:**
+- Graphene in Golem - Roadmap
+
+## 6.8.2019 - Arch workshop - Graphene workshop preparation
+**Agenda:**
+- Prepare for workshop with ITL
+
+## 01.8.2019 - Arch workshop - Payment API Continued
+**Agenda:**
+- Review current state of Payment API proposal.
+
+## 30.7.2019 - Arch workshop - Payment API Continued
+**Agenda:**
+- PR absent. Chat with LG on Payment API proposals and negative amount invoices. 
+
+**Outcomes:**
+- Added Payment API scenario where Payment Platform can be explicitly selected and changed during Requestor/Provider interaction.
+- As an implication - this may mean Concent can be integrated in the Golem generic model as a Payment Platform implementation.
+
+**Homework:**
+- MB: Add content to Payment API docs (as per TODOs)
+- MB: To add "Golem protocol interactions with licenses" into Licensing Patterns doc
+- MB: To add License implementation examples to Licensing Patterns doc
+- MB: Add standard property to indicate payment platform required (add sample values to indicate flat ethereum, Plasma?, Concent)
+
 ## 25.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
 - Follow-up on Payment API
