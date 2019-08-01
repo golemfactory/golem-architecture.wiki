@@ -10,6 +10,17 @@
 **Agenda:**
 - Review current state of Payment API proposal.
 
+**Outcomes:**
+- We rework the model of the Payment API:
+  - We introduce a concept of DebitNote - issued by Provider to request Payment, before, after or during the execution of Agreement. A DebitNote does not include "incremental" Amount, instead it notifies about Total aggregated Amount Due. At the end of Activity the Provider issues a closing Invoice, which includes Amount for the whole service.
+  - Note: in "after" payment - no Debit Notes are required. In "before" payment, a single Debit Note is issued upfront, and Invoice at closing. In "pay as you golem" - Debit Notes are issued in parallel with Activity execution, Invoice issued at the end. In "fire-and-forget" model - the Invoice is issued upfront. 
+
+**Homework:**
+- MB: to rework Payment API documentation to take the above into account.
+- MB: To add "Golem protocol interactions with licenses" into Licensing Patterns doc
+- MB: To add License implementation examples to Licensing Patterns doc
+- MB: Add standard property to indicate payment platform required (add sample values to indicate flat ethereum, Plasma?, Concent)
+
 ## 30.7.2019 - Arch workshop - Payment API Continued
 **Agenda:**
 - PR absent. Chat with LG on Payment API proposals and negative amount invoices. 
