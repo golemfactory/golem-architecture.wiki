@@ -1,3 +1,7 @@
+## 27.8.2019 - Arch workshop - DeVCon workshop
+**Agenda:**
+- DeVCon scenario honing
+
 ## 7.8.2019 - Arch workshop - Graphene workshop
 **Agenda:**
 - Graphene in Golem - Roadmap
