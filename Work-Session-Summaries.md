@@ -1,5 +1,6 @@
 ## 27.8.2019 - Arch workshop - DeVCon workshop
 **Agenda:**
+- R&D catch-up on FHE on WASM prospects (as per https://docs.google.com/document/d/17Ct2UpmPkpAwNAlK8Kr87w6pTOQ7AN9v54Tn4ixuO-s/edit?ts=5d63dbe9#)
 - DeVCon scenario honing
 
 ## 7.8.2019 - Arch workshop - Graphene workshop
