@@ -3,6 +3,9 @@
 - R&D catch-up on FHE on WASM prospects (as per https://docs.google.com/document/d/17Ct2UpmPkpAwNAlK8Kr87w6pTOQ7AN9v54Tn4ixuO-s/edit?ts=5d63dbe9#)
 - DeVCon scenario honing
 
+**Homework:**
+- MB: Test the https://hub.docker.com/r/prekucki/gwasm-tutoral docker image on Win
+
 ## 7.8.2019 - Arch workshop - Graphene workshop
 **Agenda:**
 - Graphene in Golem - Roadmap
