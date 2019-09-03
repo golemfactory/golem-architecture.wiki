@@ -1,3 +1,15 @@
+## 5.9.2019 - Arch workshop 
+**Agenda:**
+- DeVcon update
+- WireLine tele-conference
+
+## 3.9.2019 - Arch workshop - DeVCon workshop
+**Agenda:**
+- Review and update Devcon workshop action plan
+
+**Homework:**
+- MB: Rework the DevCon Workshop Action Plan into table format. 
+
 ## 29.8.2019 - Arch workshop - DeVCon workshop
 **Agenda:**
 - R&D catch-up on FHE on WASM prospects (as per https://docs.google.com/document/d/17Ct2UpmPkpAwNAlK8Kr87w6pTOQ7AN9v54Tn4ixuO-s/edit?ts=5d63dbe9#)
