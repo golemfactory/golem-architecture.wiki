@@ -3,6 +3,12 @@
 - DeVcon update
 - WireLine tele-conference
 
+**Homework:**
+- MB: Prepare slidedeck scaffolding including:
+  - Lightning talk
+  - Workshop scenario background
+  - Workshop wrap-up
+
 ## 3.9.2019 - Arch workshop - DeVCon workshop
 **Agenda:**
 - Review and update Devcon workshop action plan
