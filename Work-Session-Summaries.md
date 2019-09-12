@@ -1,3 +1,10 @@
+## 12.9.2019 - Arch workshop 
+**Agenda:**
+- DeVcon update
+
+**Homework:**
+
+
 ## 5.9.2019 - Arch workshop 
 **Agenda:**
 - DeVcon update
