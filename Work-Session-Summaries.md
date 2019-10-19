@@ -1,3 +1,15 @@
+## 22.10.2019 - Arch workshop - resumed
+**Agenda:**
+- Recap where we are with building blocks
+- Enumerate all open topics
+  - Building Blocks - Payment API specs, Onboarding API specs
+  - Market&Activity API protocol testbed - test the concept and interface of ExeUnit
+  - Market API PoC on Golem CLI 
+  - ITL -> Graphene
+  - ITL -> WASM in SGX?
+  - "Lightweight Golem"???
+
+
 ## 12.9.2019 - Arch workshop 
 **Agenda:**
 - DeVcon update
