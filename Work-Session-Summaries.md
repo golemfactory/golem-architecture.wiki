@@ -1,13 +1,37 @@
+
+## 30.10.2019 (Wed) - Arch workshop - "Lightweight Golem" kickoff
+**Agenda:**
+  - First workshop on Lightweight Golem scope & plan of attack
+  - Objective: to build some understanding of task breakdown, parties involved and plan of Arch involvement
+
+## 24.10.2019 - Arch workshop - resumed
+**Agenda:**
+  1) Prepare workshop retrospective summary & potential actions
+  2) Share the summary with Board and obtain guidelines re actions
+
 ## 22.10.2019 - Arch workshop - resumed
 **Agenda:**
 - Enumerate all open topics
-  - Building Blocks - Payment API specs, Onboarding API specs
-  - Market&Activity API protocol testbed - test the concept and interface of ExeUnit
-  - Market API PoC on Golem CLI 
-  - ITL -> Graphene
-  - ITL -> WASM in SGX?
-  - "Lightweight Golem"???
+  1) (HighP) GNT Token migration - (w/Gegez)
+  2) Followup after devcon, workshop review and next steps???
+     - MB: Devcon workshop postmortem planned (3 parts: wrapup/summary, sharing with Board, communication of summary to open team on Wednesday session)
+     - 
+  3) (HighP) "Lightweight Golem"
+    a) Building Blocks - Payment API specs, Onboarding API specs
+    b) Market&Activity API protocol testbed - test the concept and interface of ExeUnit
+    c) Market API PoC on Golem CLI 
+    d) ITL -> Graphene -> SGX-enabled native app ExeUnit
+     - we still need guidance re sequence of "sample app integrations" - to define optimal path to increasing Graphene coverage (input needed from V?)
+    e) ITL -> WASM in SGX?
+     - This does not depend on Graphene
+     - Is this a good task for ITL?
+  4) (MidP) Golem Unlimited future
+     - GU refactoring/"rearchitecturing"
+     - Standalone product?
 
+*Homework:*
+  - (G) Share the Lightweight Golem req summary
+  - (All) Read and digest the reqs plus remarks, prepare for kickoff
 
 ## 12.9.2019 - Arch workshop 
 **Agenda:**
