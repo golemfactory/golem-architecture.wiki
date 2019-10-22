@@ -30,7 +30,7 @@
      - Standalone product?
 
 *Homework:*
-  - (G) Share the Lightweight Golem req summary
+  - (G) Share the Lightweight Golem req summary [https://docs.google.com/document/d/1GZnZ725E_OIRkXzYJNlmafNGDDvR88LFaDpzAmio_nQ/edit?ts=5daf214b]
   - (All) Read and digest the reqs plus remarks, prepare for kickoff
 
 ## 12.9.2019 - Arch workshop 
