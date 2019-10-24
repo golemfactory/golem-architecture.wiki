@@ -53,8 +53,6 @@
        - cracker challenge was time wasted
          - overall? or if it was done differently, would it yield better outcome?
 
-  
-
     b) Workshop exec
       - live coding demo by Kubkon was great, and (if he wants) should be an asset in other Golem demos
       - would a different timeslot be a better choice?
