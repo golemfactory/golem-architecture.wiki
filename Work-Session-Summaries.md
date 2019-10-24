@@ -3,6 +3,8 @@
 **Agenda:**
   - First workshop on Lightweight Golem scope & plan of attack
   - Objective: to build some understanding of task breakdown, parties involved and plan of Arch involvement
+    - For consideration: Do we have a dependency of new GNT smartcontract logic on the proposed Payment API? 
+      Should we complete/stabilize Payment API before the final design of new GNT contract?
 
 ## 24.10.2019 - Arch workshop - resumed
 **Agenda:**
@@ -75,8 +77,8 @@
       - Complete hardware inventory
       - Use KubKon (esp. live coding with commentary) for conferences, talks, demos, workshops
       - Use hardware, content and scenario and run 1-2 meetups, on our conditions/venue
-        - redesign workshop to fit in our preferences - how much more effort required?
-        - TODO: consider the what expected effect?
+        - TODO: redesign workshop to fit in our preferences - how much more effort required? 
+          *Provide effort estimation by End Nov 2019*
         - Do in Warsaw, more focus on Rust coding - will potentially attract Rust developers, who may be needed fairly soonish.
 
   2) Share the summary with Board and obtain guidelines re actions
