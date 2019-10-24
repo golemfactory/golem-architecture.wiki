@@ -52,24 +52,32 @@
 
        - cracker challenge was time wasted
          - overall? or if it was done differently, would it yield better outcome?
+         - overcomplicated?
+         - not communicated?
 
     b) Workshop exec
       - live coding demo by Kubkon was great, and (if he wants) should be an asset in other Golem demos
+      - checklists are good ;) formal checklist of venue setup would be useful
       - would a different timeslot be a better choice?
         - we wouldnt make it with hardware setup
         - only demo
         - ...but more people
-      - no sound amplification! no mics!
+      - no sound amplification! no mics! worth having own equipment?
       - funny "grumpy" interaction between presenters ;)
+      - turning the lights off was a bad choice!
+      - recording of the session - failed!
+      - stick to the plan
 
     c) Next steps
+      - Run assessment of selected team member's reflections of Devcon prep collaboration (or lack thereof)
+        - to make amends where sensible
       - Complete gwasm-runner Brass backend
       - Complete hardware inventory
       - Use KubKon (esp. live coding with commentary) for conferences, talks, demos, workshops
       - Use hardware, content and scenario and run 1-2 meetups, on our conditions/venue
-        - how much more effort required?
-        - what expected effect?
-
+        - redesign workshop to fit in our preferences - how much more effort required?
+        - TODO: consider the what expected effect?
+        - Do in Warsaw, more focus on Rust coding - will potentially attract Rust developers, who may be needed fairly soonish.
 
   2) Share the summary with Board and obtain guidelines re actions
 
