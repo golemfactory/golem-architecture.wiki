@@ -7,6 +7,73 @@
 ## 24.10.2019 - Arch workshop - resumed
 **Agenda:**
   1) Prepare workshop retrospective summary & potential actions
+    a) Workshop prep
+       - moments of pressure and negative emotions
+         - everyone had good intentions, 
+         - "I don't want to go through this again"
+         - milestones help to achieve focus...
+           ...but how to focus with minimal stress as side effect?
+         - overcommitment is double-destructive
+           - better to raise early "I won't do" than accept and not deliver
+           - overcommitment partially due to missed estimates
+         - could have been prevented if we took some risk and started preps early 
+         - contributed to communication chaos
+
+       - "Crazy" Devcon submission
+         - when submitting the topic, we were thinking of different content!
+         - ...the topic has been amended in order to "win the slot"... suddenly focus was shifted to WASM
+         - we were waiting until mid Aug for acceptance - doing nothing for the workshop content
+           - even though we knew we really had nothing ready when we submitted
+         - ultimately when we received acceptance - the main goal to avoid embarassment - and we have succeeded :)
+       - WASM in GU is almost a side-effect of the workshop preps.
+         - ...but this required a change of project plans (GU in Brass integration
+       - gwasm-runner was designed and built
+         - an exercise in API design
+         - a long-running effect - a tool which is part of Golem ecosystem, and is being finalized (with Brass backend in progress)
+
+       - perceived impact of Devcon preps on other projects
+         - it escalated quickly to involve almost everyone on the floor!
+         - seems all other projects had stopped...
+         - ...but did they, really? 
+   
+       - workshop preps yielded one of most cost-effective products, as in 6 weeks you burn a limited amount of effort
+         - 
+
+       - hardware design and provisioning
+         - two PCs were overkill? a few laptops would be sufficient
+         - design and specs were partially erratic (non-identical PCs were ordered, WiFi cards were insufficient)
+         - all in all - multiple redundancies were effective
+         - ordering was done fairly efficiently
+         - Y2 support was spot on!
+
+       - using Docker for dev tools was a good choice
+
+       - last minute updates are bad, but one in particular:
+         - last minute UI updates (auto-updates of GU status) caused unexpected issues with page refresh which impacted the live presentation (ironic, because if we didn't update this, there would less pressure during the execution)
+
+       - cracker challenge was time wasted
+         - overall? or if it was done differently, would it yield better outcome?
+
+  
+
+    b) Workshop exec
+      - live coding demo by Kubkon was great, and (if he wants) should be an asset in other Golem demos
+      - would a different timeslot be a better choice?
+        - we wouldnt make it with hardware setup
+        - only demo
+        - ...but more people
+      - no sound amplification! no mics!
+      - funny "grumpy" interaction between presenters ;)
+
+    c) Next steps
+      - Complete gwasm-runner Brass backend
+      - Complete hardware inventory
+      - Use KubKon (esp. live coding with commentary) for conferences, talks, demos, workshops
+      - Use hardware, content and scenario and run 1-2 meetups, on our conditions/venue
+        - how much more effort required?
+        - what expected effect?
+
+
   2) Share the summary with Board and obtain guidelines re actions
 
 ## 22.10.2019 - Arch workshop - resumed
