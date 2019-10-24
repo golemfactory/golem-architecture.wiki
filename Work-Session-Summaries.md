@@ -35,9 +35,8 @@
          - it escalated quickly to involve almost everyone on the floor!
          - seems all other projects had stopped...
          - ...but did they, really? 
-   
-       - workshop preps yielded one of most cost-effective products, as in 6 weeks you burn a limited amount of effort
-         - 
+
+       - workshop preps yielded one of most cost-effective products, as in 6 weeks you burn a limited amount of effort 
 
        - hardware design and provisioning
          - two PCs were overkill? a few laptops would be sufficient
