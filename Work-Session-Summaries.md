@@ -5,6 +5,7 @@
   - Objective: to build some understanding of task breakdown, parties involved and plan of Arch involvement
     - For consideration: Do we have a dependency of new GNT smartcontract logic on the proposed Payment API? 
       Should we complete/stabilize Payment API before the final design of new GNT contract?
+      Include the task to design the architectural and coding patterns, pattern repo? 
 
 ## 24.10.2019 - Arch workshop - resumed
 **Agenda:**
