@@ -1,3 +1,15 @@
+## 31.10.2019 (Wed) - Arch workshop - "Lightweight Golem" technical design
+
+**Agenda:**
+  - Identify 1st level components, their responsibility and relationships.
+    - High-level component diagram with dependencies?
+  - Label the identified components with "risk level" and propose the sequence of attack.
+  - Decide on content & layout of component specs, including: 
+     - Indication of scope of responsibility
+     - Specification of interfaces (methods/callbacks, or messages received vs. messages sent)
+     - Dependencies on other components
+     - Sequence diagrams of basic flows
+
 
 ## 30.10.2019 (Wed) - Arch workshop - "Lightweight Golem" kickoff
 **Agenda:**
@@ -6,6 +18,9 @@
     - For consideration: Do we have a dependency of new GNT smartcontract logic on the proposed Payment API? 
       Should we complete/stabilize Payment API before the final design of new GNT contract?
       Include the task to design the architectural and coding patterns, pattern repo? 
+
+**Outcomes:**
+  - We start with a broader forum (including Marek F.) to put down first draft of technical design, and decomposition onto components & interfaces.
 
 ## 24.10.2019 - Arch workshop - resumed
 **Agenda:**
