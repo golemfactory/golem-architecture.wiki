@@ -10,6 +10,12 @@
      - Dependencies on other components
      - Sequence diagrams of basic flows
 
+**Homework:**
+- MB: Start the Lightweight Golem Tech Design Spec doc
+- PR: Attack the "Design Golem Provider Agent" - to give better indication of what's inside, responsibilitites, interfaces.
+- MF: Review Activity API Protocol Specs, thinking about WASM ExeUnit design.
+
+
 
 ## 30.10.2019 (Wed) - Arch workshop - "Lightweight Golem" kickoff
 **Agenda:**
