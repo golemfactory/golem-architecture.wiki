@@ -1,3 +1,26 @@
+## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
+
+**Agenda:**
+- Describe ExeUnit interfaces and interactions with Golem Daemon and Provider Agent
+
+## 05.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
+
+**Agenda:**
+- Review of Provider Agent thoughts
+  - Sample Offers for WASM
+- Recap the ExeUnit <-> Requestor communication
+  - Discuss the ExeUnit interface and its interactions with other parties (Provider Agent, Activity API, etc.)
+
+**Homework:**
+- On Offer props -> PR: adjust the sample
+  - MB -> update Standards with new props
+       - MB: find the standard property defining Payment Cap, or add one if doesn't exist, add soft limit and hard limit (reaching soft limit triggers a debit note, reaching hard limit kills the Activity (destroyActivity()) )
+
+- PR: to continue working on the Agent model & description: https://github.com/golemfactory/golem-architecture/blob/prekicki/ltg/projects/ltg/ltg-provider-agent.md       
+
+- PR/MF: Prepare the Service Relaying API (SRAPI) specs to describe the "Service Registration" features in Golem Daemon to enable ExeUnit to listen to messages sent via Activity API 
+
+
 ## 31.10.2019 (Wed) - Arch workshop - "Lightweight Golem" technical design
 
 **Agenda:**
