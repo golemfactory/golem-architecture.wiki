@@ -1,7 +1,23 @@
+## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
+
+**Agenda:**
+- Recap the ExeUnit concept and provide briefing for a potential owner of the ExeUnit thread of tasks
+- Brainstorm the structure of Requestor Client App
+
 ## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
 **Agenda:**
 - Describe ExeUnit interfaces and interactions with Golem Daemon and Provider Agent
+
+**Homework:**
+- MB consider the Task breakdown threads and identify dependencies between them to show the initial tasks to assign.
+- MB redraw the arch diagram to indicate the SRAPI as a separate module, but embedded in Golem Daemon.
+  - Also indicate Market API and others - as clients of SRAPI, even if in first instance they will be embedded in Golem Daemon process.
+  - Indicate GolemNet implementations as modules/crates which are dependencies for SRAPI module.
+
+- PR to brief Filip on the quest for Development Lifecycle guidelines
+- MF carry on with SRAPI specs (eg keep authorization out of scope) and concept article on https://github.com/golemfactory/golem-architecture/blob/draft/docs/sr-api/sr-api-concept.md 
+- PR carry on with Provider Agent concept article in https://github.com/golemfactory/golem-architecture/blob/draft/docs/ltg/provider-agent/ltg-provider-agent.md 
 
 ## 05.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
