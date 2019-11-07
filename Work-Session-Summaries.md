@@ -1,7 +1,11 @@
-## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
+## 14.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
 **Agenda:**
 - Recap the ExeUnit concept and provide briefing for a potential owner of the ExeUnit thread of tasks
+
+## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
+
+**Agenda:**
 - Brainstorm the structure of Requestor Client App
 
 ## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
