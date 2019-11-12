@@ -2,7 +2,7 @@
 
 **Agenda:**
 - Recap the ExeUnit concept and provide briefing for a potential owner of the ExeUnit thread of tasks
-- Review the tech concepts of SRAPI registrations (as prepared by MF/PR)
+- Review the tech concepts of GSB API registrations (as prepared by MF/PR)
 
 
 ## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
@@ -17,7 +17,7 @@
 - MB Review the nanomsg
 - MB Add QA-related tasks/effort into plan
 - MB Supplement the tech doc with today sessions outcomes (re Requestor App)
-- MF/PR Brainstorm the tech details of SRAPI registration and ExeUnit communication
+- MF/PR Brainstorm the tech details of GSB API registration and ExeUnit communication
 - MB/MF - rename SRAPI to "Golem Service Bus API"
 
 ## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
@@ -27,12 +27,12 @@
 
 **Homework:**
 - MB consider the Task breakdown threads and identify dependencies between them to show the initial tasks to assign.
-- MB redraw the arch diagram to indicate the SRAPI as a separate module, but embedded in Golem Daemon.
-  - Also indicate Market API and others - as clients of SRAPI, even if in first instance they will be embedded in Golem Daemon process.
-  - Indicate GolemNet implementations as modules/crates which are dependencies for SRAPI module.
+- MB redraw the arch diagram to indicate the GSB API as a separate module, but embedded in Golem Daemon.
+  - Also indicate Market API and others - as clients of GSB API, even if in first instance they will be embedded in Golem Daemon process.
+  - Indicate GolemNet implementations as modules/crates which are dependencies for GSB API module.
 
 - PR to brief Filip on the quest for Development Lifecycle guidelines
-- MF carry on with SRAPI specs (eg keep authorization out of scope) and concept article on https://github.com/golemfactory/golem-architecture/blob/draft/docs/sr-api/sr-api-concept.md 
+- MF carry on with GSB API specs (eg keep authorization out of scope) and concept article on https://github.com/golemfactory/golem-architecture/blob/draft/docs/sr-api/sr-api-concept.md 
 - PR carry on with Provider Agent concept article in https://github.com/golemfactory/golem-architecture/blob/draft/docs/ltg/provider-agent/ltg-provider-agent.md 
 
 ## 05.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
@@ -50,7 +50,7 @@
 
 - PR: to continue working on the Agent model & description: https://github.com/golemfactory/golem-architecture/blob/prekicki/ltg/projects/ltg/ltg-provider-agent.md       
 
-- PR/MF: Prepare the Service Relaying API (SRAPI) specs to describe the "Service Registration" features in Golem Daemon to enable ExeUnit to listen to messages sent via Activity API 
+- PR/MF: Prepare the Service Relaying API (Golem Service Bus API) specs to describe the "Service Registration" features in Golem Daemon to enable ExeUnit to listen to messages sent via Activity API 
 
 
 ## 31.10.2019 (Wed) - Arch workshop - "Lightweight Golem" technical design
