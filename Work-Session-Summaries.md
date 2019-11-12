@@ -18,6 +18,7 @@
 - MB Add QA-related tasks/effort into plan
 - MB Supplement the tech doc with today sessions outcomes (re Requestor App)
 - MF/PR Brainstorm the tech details of SRAPI registration and ExeUnit communication
+- MB/MF - rename SRAPI to "Golem Service Bus API"
 
 ## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
