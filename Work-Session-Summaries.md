@@ -2,11 +2,22 @@
 
 **Agenda:**
 - Recap the ExeUnit concept and provide briefing for a potential owner of the ExeUnit thread of tasks
+- Review the tech concepts of SRAPI registrations (as prepared by MF/PR)
+
 
 ## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
 **Agenda:**
 - Brainstorm the structure of Requestor Client App
+
+**Outcomes:**
+- The draft WBS/task plan has been created. How do we progress with getting resources? 
+
+**Homework:**
+- MB Review the nanomsg
+- MB Add QA-related tasks/effort into plan
+- MB Supplement the tech doc with today sessions outcomes (re Requestor App)
+- MF/PR Brainstorm the tech details of SRAPI registration and ExeUnit communication
 
 ## 07.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
