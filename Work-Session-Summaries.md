@@ -1,9 +1,23 @@
+## 19.11.2019 - Arch workshop - LTG cont
+
+**Agenda:**
+- Provide briefing to PM about the task breakdown, dependencies, known resources, etc.
+- How to utilize GertJan? Can he offload MF/AW on all non-ltg tasks?
+
+
 ## 14.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
 **Agenda:**
 - Recap the ExeUnit concept and provide briefing for a potential owner of the ExeUnit thread of tasks
 - Review the tech concepts of GSB API registrations (as prepared by MF/PR)
 
+**Homework:**
+- AW Read Activity API Specs
+- MB On Tuesday, when availability of KubKon is knonw, pass the message to AW (if Kubkon not available - AW to dig into ExeUnit design. If KubKon picks ExeUnit, AW to pick Activity API impl design)
+- MB Study PUB/SUB model implementation in NNG - can I extend the MarketApiTestBed with simulated GSB API endpoint??? is it possible???
+- MP/PCh Review the MarketAPI TestBed status - how to use in Market API Mk1?
+- MF Catch-up with Filip on GolemNet API - it is important to have a persisted draft of GolemNet API operations.
+- PR 
 
 ## 12.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
