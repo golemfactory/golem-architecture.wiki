@@ -4,7 +4,7 @@
 - [PM] Provide briefing to PM about the task breakdown, dependencies, known resources, etc.
 - [ltg] Re. (https://github.com/golemfactory/golem-architecture/blob/draft/docs/golem-net/golem-net-mk1-hub.md) - can we also have an "API specification", ie. the GolemNet API essentially exposes one operation: `send(address, payload)`, and is "hooked" into the default message listener (the GSB), etc...
   - Also, Mk1 is expected to use the "hub" - we also need some specification of the 'hub'.
-- [ltg] In the (https://github.com/golemfactory/golem-architecture/blob/draft/docs/gsb-api/gsb-api-concept.md) - can we have at least one example of communication between *API module via GSB via GolemNet to another node and back?
+- [ltg] In the (https://github.com/golemfactory/golem-architecture/blob/draft/docs/gsb-api/gsb-api-concept.md) - can we have at least one example of communication between *API module via GSB via GolemNet to another node and back? I can help draw the communication diagram to illustrate that...
 - How to utilize GertJan? Can he offload MF/AW on all non-ltg tasks?
 
 
