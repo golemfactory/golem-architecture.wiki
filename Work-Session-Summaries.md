@@ -7,6 +7,15 @@
 - [ltg] In the (https://github.com/golemfactory/golem-architecture/blob/draft/docs/gsb-api/gsb-api-concept.md) - can we have at least one example of communication between *API module via GSB via GolemNet to another node and back? I can help draw the communication diagram to illustrate that...
 - How to utilize GertJan? Can he offload MF/AW on all non-ltg tasks?
 
+**Homework:**
+- PR/Filip - setup repo structure:
+  - golem-daemon executable module
+  - golem-service-bus crate placeholder
+  - golem-net-mk1 crate placeholder
+  - golem-market-api-mk1 crate placeholder
+  - golem-activity-api-default crate placeholder
+  - golem-payment-api-basic crate placeholder
+
 
 ## 15.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
