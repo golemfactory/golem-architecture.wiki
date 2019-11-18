@@ -9,12 +9,12 @@
 
 **Homework:**
 - PR/Filip - setup repo structure:
-  - golem-daemon executable module
-  - golem-service-bus crate placeholder
-  - golem-net-mk1 crate placeholder
-  - golem-market-api-mk1 crate placeholder
-  - golem-activity-api-default crate placeholder
-  - golem-payment-api-basic crate placeholder
+  - `golem-daemon` executable module
+  - `golem-service-bus` crate placeholder
+  - `golem-net-mk1` crate placeholder
+  - `golem-market-api-mk1` crate placeholder
+  - `golem-activity-api-default` crate placeholder
+  - `golem-payment-api-basic` crate placeholder
 
 
 ## 15.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
