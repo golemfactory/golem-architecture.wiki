@@ -8,14 +8,22 @@
 - How to utilize GertJan? Can he offload MF/AW on all non-ltg tasks?
 
 **Homework:**
-- PR/Filip - setup repo structure:
-  - `golem-daemon` executable module
-  - `golem-service-bus` crate placeholder
-  - `golem-net-mk1` crate placeholder
-  - `golem-market-api-mk1` crate placeholder
-  - `golem-activity-api-default` crate placeholder
-  - `golem-payment-api-basic` crate placeholder
-
+- PCh - setup repo structure (according to latest conventions ;) ):
+  - must have `golem-daemon` executable module
+  - `service-bus` crate placeholders?
+  - ...others
+- PCh - digest the Market API Mk1 impl (as router to MarketAPI TestBed, with JWT assignment)
+  - How should the JWT be constructed?
+- MB: Raise the requirement for LTG security consulting (ongoing) by ITL
+  - List the security review tasks in LTG plan
+  - Raise request for weekly participation in Arch workshops (for catch-up, reporting, and scheduling individual security activities)
+- PR: To raise with the need to address in SDP (at least mention as placeholders):
+  - Control of project dependency upgrades (ie. no spontaneous, non-consulted dependency updates).
+  - Versioning approach (how is versioning controlled, who assigns version numbers)
+    - Versioning matrix
+- KK to liaise with MF and AW to discuss the ExeUnit interfaces (with GSB and Agent)
+- MF work with Filip to define GolemNet API
+- PR/MF/PCh/Filip - lay groundwork for dev activities
 
 ## 15.11.2019 - Arch workshop - "Lightweight Golem" technical design cont
 
