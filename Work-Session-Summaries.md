@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Review homework ;)
+  Can https://github.com/golemfactory/yagna/tree/master/interfaces/specs be somehow linked to https://github.com/golemfactory/golem-architecture/tree/draft/specs ???
 - [PM] Provide briefing to PM about the task breakdown, dependencies, known resources, etc.
 - Review the pipeline of work for ITL, decide on priorities and potential descoping of low-priority items.
 
