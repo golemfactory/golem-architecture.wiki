@@ -6,6 +6,17 @@
 - [PM] Provide briefing to PM about the task breakdown, dependencies, known resources, etc.
 - Review the pipeline of work for ITL, decide on priorities and potential descoping of low-priority items.
 
+**Homework:**
+- Filip/PR - Fill the README.md in yagna repo to indicate the purpose of all modules in hierarchy.
+- AW/PR: digest the service-bus crate placeolder, describe the gsb client design pattern
+- AW to reach out to Daniel and agree/build the CI&auto-build setup for yagna repo (so that it is up before GSB code starts getting commited)
+  - cargo test
+  - cargo fmt
+  - cargo doc
+  - ...?
+- MB: reach out to KubKon and invite for Tue to give update.
+- MB review MF's pull request with GolemNet Hub API proposal (eg look at authentication proposed).
+
 ## 19.11.2019 - Arch workshop - LTG cont
 
 **Agenda:**
