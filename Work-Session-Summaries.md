@@ -1,3 +1,8 @@
+## 26.11.2019 - Arch workshop - Payment API cont
+
+**Agenda:**
+- Payment API resurrection
+
 ## 21.11.2019 - Arch workshop - LTG cont
 
 **Agenda:**
@@ -16,6 +21,8 @@
   - ...?
 - MB: reach out to KubKon and invite for Tue to give update.
 - MB review MF's pull request with GolemNet Hub API proposal (eg look at authentication proposed).
+- MB review the Payment API state (for the mtg on Tue)
+- MF Digest the Activity API specs in order to come up with default implementation concept.
 
 ## 19.11.2019 - Arch workshop - LTG cont
 
