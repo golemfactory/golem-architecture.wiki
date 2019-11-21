@@ -23,6 +23,7 @@
 - MB review MF's pull request with GolemNet Hub API proposal (eg look at authentication proposed).
 - MB review the Payment API state (for the mtg on Tue)
 - MF Digest the Activity API specs in order to come up with default implementation concept.
+- PR brief the 'eth experts" with the basics of Payment API concepts
 
 ## 19.11.2019 - Arch workshop - LTG cont
 
