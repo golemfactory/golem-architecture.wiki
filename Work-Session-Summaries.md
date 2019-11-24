@@ -1,6 +1,7 @@
 ## 26.11.2019 - Arch workshop - Payment API cont
 
 **Agenda:**
+- Review GolemNet API proposal (as per https://github.com/golemfactory/golem-architecture/pull/7 )
 - Payment API resurrection
 
 ## 21.11.2019 - Arch workshop - LTG cont
