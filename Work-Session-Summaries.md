@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Review GolemNet API proposal (as per https://github.com/golemfactory/golem-architecture/pull/7 )
+  - Should we proceed with implementation of Hub in the GolemClientMockAPI? Would probably be the quickest...
 - Payment API resurrection
 
 ## 21.11.2019 - Arch workshop - LTG cont
