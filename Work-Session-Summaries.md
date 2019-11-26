@@ -17,6 +17,8 @@
 
 **Homework:**
 - PR/MF+PM: fill LTG JIRA...?
+- MF update GolemNet Hub API specs
+- MB implement GolemNet Hub Mk1 in GolemCLientMockAPI
 
 ## 21.11.2019 - Arch workshop - LTG cont
 
