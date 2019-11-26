@@ -1,9 +1,22 @@
-## 26.11.2019 - Arch workshop - Payment API cont
+## 28.11.2019 - Arch workshop - 
+
+**Agenda:**
+- Review additional modules/components (as identified in discussions so far, as they must be included in Technical)
+  - Golem Daemon Persistence layer (ER model?)
+  - Configuration Mgr module?
+- UX concepts in early stage
+  - Installation of Golem components?
+  - CLI use cases
+
+## 26.11.2019 - Arch workshop - ExeUnit early reqs briefing
 
 **Agenda:**
 - Review GolemNet API proposal (as per https://github.com/golemfactory/golem-architecture/pull/7 )
   - Should we proceed with implementation of Hub in the GolemClientMockAPI? Would probably be the quickest...
 - Payment API resurrection
+
+**Homework:**
+- PR/MF+PM: fill LTG JIRA...?
 
 ## 21.11.2019 - Arch workshop - LTG cont
 
