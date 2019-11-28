@@ -8,6 +8,17 @@
   - Installation of Golem components?
   - CLI use cases
 
+**Homework:**
+- MB Merge all side branches in golem-architecture to 'draft', and then move all docs into a hierarchy in yagna/Wiki, plus update links in Technical Concept GDoc.
+- PCh Update the https://github.com/golemfactory/golem-architecture/blob/draft/docs/market-api/market-api-mk1-central-exchange.md to clearly indicate what is being built as Mk1 (ie. client-side lib/crate to communicate with API REST endpoints)
+  - TODO change the Mk1 module/crate name from market-api to stg generic?
+- MF Update the GolemNET yaml (DONE)
+- MB merge above PullRequest and add the mock implementaiton of router
+- PR continue the client-side code of GSB communication
+
+
+
+
 ## 26.11.2019 - Arch workshop - ExeUnit early reqs briefing
 
 **Agenda:**
