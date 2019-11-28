@@ -1,21 +1,27 @@
-## 28.11.2019 - Arch workshop - 
+## 3.12.2019 - Arch workshop - 
 
 **Agenda:**
 - Review additional modules/components (as identified in discussions so far, as they must be included in Technical)
   - Golem Daemon Persistence layer (ER model?)
   - Configuration Mgr module?
+
+## 28.11.2019 - Arch workshop - 
+
+**Agenda:**
 - UX concepts in early stage
   - Installation of Golem components?
   - CLI use cases
 
 **Homework:**
 - MB Merge all side branches in golem-architecture to 'draft', and then move all docs into a hierarchy in yagna/Wiki, plus update links in Technical Concept GDoc.
+- MB how to indicate the "interop" library as explicitly separate component to Tehcnical COncept
 - PCh Update the https://github.com/golemfactory/golem-architecture/blob/draft/docs/market-api/market-api-mk1-central-exchange.md to clearly indicate what is being built as Mk1 (ie. client-side lib/crate to communicate with API REST endpoints)
   - TODO change the Mk1 module/crate name from market-api to stg generic?
 - MF Update the GolemNET yaml (DONE)
 - MB merge above PullRequest and add the mock implementaiton of router
 - PR continue the client-side code of GSB communication
-
+- PR share the CLI use cases list
+- MB Add CLI module and use cases list to the Technical concept mention
 
 
 
