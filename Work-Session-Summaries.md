@@ -2,6 +2,7 @@
 
 **Agenda:**
 - Review additional modules/components (as identified in discussions so far, as they must be included in Technical)
+  - GolemNet Hub API nuances (Sender in message)
   - Identity/Security concepts - JWT format???
   - Golem Daemon Persistence layer (ER model?)
   - Configuration Mgr module?
