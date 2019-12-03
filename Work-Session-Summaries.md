@@ -1,11 +1,16 @@
-## 3.12.2019 - Arch workshop - 
+## 5.12.2019 - Arch workshop - 
 
 **Agenda:**
 - Review additional modules/components (as identified in discussions so far, as they must be included in Technical)
-  - GolemNet Hub API nuances (Sender in message)
+  - Fate of GolemNet Hub
   - Identity/Security concepts - JWT format???
   - Golem Daemon Persistence layer (ER model?)
   - Configuration Mgr module?
+
+## 3.12.2019 - Arch workshop - 
+
+**Agenda:**
+- Reconciliation and rework of Activity API swagger yaml
 
 ## 28.11.2019 - Arch workshop - 
 
