@@ -1,11 +1,15 @@
-## 5.12.2019 - Arch workshop - 
+## 10.12.2019 - Arch workshop - 
 
 **Agenda:**
 - Review additional modules/components (as identified in discussions so far, as they must be included in Technical)
-  - Fate of GolemNet Hub
-  - Identity/Security concepts - JWT format???
+  - Identity/Security concepts - authentication of Daemon's REST API? how is node's keyset generated? how is it managed? stored?
   - Golem Daemon Persistence layer (ER model?)
   - Configuration Mgr module?
+
+## 5.12.2019 - Arch workshop 
+
+**Agenda:**
+- Alignment and adjustment of projected scope of 1st 3 sprints of Yagna project, realigned the scope of GolemNet Mk1.
 
 ## 3.12.2019 - Arch workshop - 
 
