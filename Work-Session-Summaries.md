@@ -9,7 +9,7 @@
 ## 5.12.2019 - Arch workshop 
 
 **Agenda:**
-- Alignment and adjustment of projected scope of 1st 3 sprints of Yagna project, realigned the scope of GolemNet Mk1.
+- Alignment and adjustment of projected scope of 1st 3 sprints of Yagna project, realigned the scope of MarketAPI Mk0, GolemNet Mk1.
 
 ## 3.12.2019 - Arch workshop - 
 
