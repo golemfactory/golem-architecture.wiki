@@ -6,6 +6,8 @@
   - Golem Daemon Persistence layer (ER model?)
   - Configuration Mgr module?
 
+NOTE: Convert the above into JIRA items into backlog
+
 ## 5.12.2019 - Arch workshop 
 
 **Agenda:**
