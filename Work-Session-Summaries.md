@@ -8,6 +8,11 @@
 
 NOTE: Convert the above into JIRA items into backlog
 
+**Homework:**
+- MB To propose a draft of ER model for Daemon Persistence layer
+  - Assume separation of datamodel between API segments (Market vs Activity vs Payment)
+
+
 ## 5.12.2019 - Arch workshop 
 
 **Agenda:**
