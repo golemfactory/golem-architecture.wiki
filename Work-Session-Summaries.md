@@ -7,9 +7,10 @@
 
 - Agreement state is required. (Created, Sent, Canceled, Closed, ...)
 - Subscription and Proposal are not needed. negotiation can be in-memory. 
-- Agreement parts in JSON format are required. Signatures in binary format are required.
+- Agreement parts in JSON format are required (after Proposal object removal). Signatures in binary format are required.
 
 NOTE: SQLite does not have decimal integer types. decimal(18,0) could be implemented only as string.
+NOTE: Debit Notes and Payments are subject to spaprate discussion.
 
 ## 10.12.2019 - Arch workshop - 
 
