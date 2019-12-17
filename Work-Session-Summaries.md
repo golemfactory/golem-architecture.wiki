@@ -9,6 +9,7 @@
 - Subscription and Proposal are not needed. negotiation can be in-memory. 
 - Agreement parts in JSON format are required. Signatures in binary format are required.
 
+NOTE: SQLite does not have decimal integer types. decimal(18,0) could be implemented only as string.
 
 ## 10.12.2019 - Arch workshop - 
 
