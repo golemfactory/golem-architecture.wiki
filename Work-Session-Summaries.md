@@ -1,3 +1,15 @@
+## 17.12.2019 -
+
+**Agenda:**
+- Review ERD
+
+**ERD Remarks**
+
+- Agreement state is required. (Created, Sent, Canceled, Closed, ...)
+- Subscription and Proposal are not needed. negotiation can be in-memory. 
+- Agreement parts in JSON format are required. Signatures in binary format are required.
+
+
 ## 10.12.2019 - Arch workshop - 
 
 **Agenda:**
