@@ -1,13 +1,29 @@
-## 17.12.2019 -
+## 19.12.2019 -
 
 **Agenda:**
 - Review ERD
 
+**Homework:**
+- (Someone): Provide a communication diagram of full Activity lifecycle to illustrate the sequence of communication between: Activity API Impl (Provider), Provider Agent, ExeUnit, GSB, Activity API Impl (Req)
+- PR: Discuss with KubKon the rpc message format to communicate the State and Usage from ExeUnit to...where? 
+
+- MB: Wait for MF to publish the Activity API impl, to make sure I understand the impl correctly
+- MB: Update the ER diagram with comments below
+- MB: Develop the sqlite script to represent the datamodel
+- MB: Write markdown article to specify the datamodel table&column semantics
+
+
+
 **ERD Remarks**
 
 - Agreement state is required. (Created, Sent, Canceled, Closed, ...)
-- Subscription and Proposal are not needed. negotiation can be in-memory. 
-- Agreement parts in JSON format are required (after Proposal object removal). Signatures in binary format are required.
+- Subscription and Proposal are not needed. negotiation can be in-memory.  So remove Proposal, and move relevant info into Agreement.
+- Agreement parts in JSON format are required (after Proposal object removal). 
+  - Keep 4 fields Demand constr, Demand Props, Offer constr, Offer props,
+  - Signatures in binary format are required.
+  - Need to define schema of agreement artifact so that the signatures can be calculated
+    - as 3 subsequent fields (3 subsequent signatures)
+  - Change all decimals to text fields
 
 NOTE: SQLite does not have decimal integer types. decimal(18,0) could be implemented only as string.
 NOTE: Debit Notes and Payments are subject to spaprate discussion.
