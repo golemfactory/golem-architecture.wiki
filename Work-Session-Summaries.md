@@ -7,6 +7,7 @@
 
 **Agenda:**
 - Confirm Sprint 3 task assignments
+- Review Market API yaml proposed changes
 
 ## 19.12.2019 -
 
