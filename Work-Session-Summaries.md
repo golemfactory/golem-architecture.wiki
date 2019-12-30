@@ -1,3 +1,13 @@
+## 07.01.2020 - Arch workshop - High level Yagna overview
+
+**Agenda:**
+- Run first session of "High level Yagna overview" for the purposes of thread modeling (JIRA SGX-82)
+
+## 02.01.2020 - Arch workshop
+
+**Agenda:**
+- Confirm Sprint 3 task assignments
+
 ## 19.12.2019 -
 
 **Agenda:**
