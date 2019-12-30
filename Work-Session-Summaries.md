@@ -11,6 +11,7 @@
 - MB: Update the ER diagram with comments below
 - MB: Develop the sqlite script to represent the datamodel
 - MB: Write markdown article to specify the datamodel table&column semantics
+- MB: commit into core/persistence module
 
 
 
