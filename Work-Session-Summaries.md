@@ -1,7 +1,15 @@
+## 14.01.2020 - Arch workshop - Yagna Sprint 3 demo dryrun
+
+**Agenda:**
+- Yagna Sprint 3 demo dryrun
+
 ## 07.01.2020 - Arch workshop - High level Yagna overview
 
 **Agenda:**
 - Run first session of "High level Yagna overview" for the purposes of thread modeling (JIRA SGX-82)
+
+**Homework:**
+- MB: Adjust the .NET Core Requestor Client to the Yagna Daemon (post Sprint 3)
 
 ## 02.01.2020 - Arch workshop
 
