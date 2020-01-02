@@ -11,11 +11,20 @@
 **Homework:**
 - MB: Adjust the .NET Core Requestor Client to the Yagna Daemon (post Sprint 3)
 
+
 ## 02.01.2020 - Arch workshop
 
 **Agenda:**
 - Confirm Sprint 3 task assignments
 - Review Market API yaml proposed changes
+
+**Homework:**
+- MB: Edit BB04.1 sequence diagram - move the Agreement(sign) call from CreateAgreement() to ConfirmAgreement()
+- MB: Implement changes in testbed
+  - POST agreement - returns agreement Id (as er yaml 1.3.1)
+- PCh: Modify Market API yaml and adjust client code:
+  - CreateAgreement() operation - only requires ProposalId and ExpirationDate on input. (ie rollback the changes proposed in 1.3.0)
+  - GET agreement - return Agreement body by Agreement Id (to both Requestor and Provider)
 
 ## 19.12.2019 -
 
