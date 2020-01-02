@@ -25,6 +25,7 @@
 - PCh: Modify Market API yaml and adjust client code:
   - CreateAgreement() operation - only requires ProposalId and ExpirationDate on input. (ie rollback the changes proposed in 1.3.0)
   - GET agreement - return Agreement body by Agreement Id (to both Requestor and Provider)
+- MF: Activity API Yaml changes: on Provider side, change PUT state & PIT usage to GET state & GET usage. 
 
 ## 19.12.2019 -
 
