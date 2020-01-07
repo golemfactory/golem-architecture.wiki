@@ -9,6 +9,7 @@
 - Run first session of "High level Yagna overview" for the purposes of thread modeling (JIRA SGX-82)
 
 **Homework:**
+- MB: Modify Market API sequence diagram to indicate WaitForApproval() vs Confirm().
 - MB: Adjust the .NET Core Requestor Client to the Yagna Daemon (post Sprint 3)
 
 
