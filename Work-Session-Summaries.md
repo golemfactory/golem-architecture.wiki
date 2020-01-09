@@ -3,15 +3,19 @@
 **Agenda:**
 - Yagna Sprint 3 demo dryrun
 
-## 07.01.2020 - Arch workshop - High level Yagna overview
+## 09.01.2020 - Arch workshop - High level Yagna overview
 
 **Agenda:**
-- Run first session of "High level Yagna overview" for the purposes of thread modeling (JIRA SGX-82)
+- Review and adjust Market API 1.4.2
 
 **Homework:**
 - MB: Modify Market API sequence diagram to indicate WaitForApproval() vs Confirm().
 - MB: Adjust the .NET Core Requestor Client to the Yagna Daemon (post Sprint 3)
 
+## 07.01.2020 - Arch workshop - High level Yagna overview
+
+**Agenda:**
+- Run first session of "High level Yagna overview" for the purposes of thread modeling (JIRA SGX-82)
 
 ## 02.01.2020 - Arch workshop
 
