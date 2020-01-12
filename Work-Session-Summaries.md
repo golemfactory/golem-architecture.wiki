@@ -9,7 +9,7 @@
 - Review and adjust Market API 1.4.2
 
 **Homework:**
-- MB: Modify Market API sequence diagram to indicate WaitForApproval() vs Confirm().
+- (DONE) MB: Modify Market API sequence diagram to indicate WaitForApproval() vs Confirm().
 - MB: Adjust the .NET Core Requestor Client to the Yagna Daemon (post Sprint 3)
 
 ## 07.01.2020 - Arch workshop - High level Yagna overview
