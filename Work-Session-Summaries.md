@@ -1,5 +1,8 @@
 ## 16.01.2020 - Arch workshop - ...
 
+**Homework:**
+- Witek is still working on Provider Agent mock using old Market API specs. Maybe he should switch to Market API client code and update to latest 1.4.2 specs, and then continue with Provider mock.
+
 Agenda:
 - MB individual tasks:
   - Collaborate on Payment API yaml specs
@@ -9,6 +12,7 @@ Agenda:
       - what status codes do we return and when?
   - Collaborate on Yagna Daemon integration - from QA point of view
     - Organize the test/functional scenarios
+    - Explore existing command space and specify/execute scenarios on Win
     - Actually execute scenarios on code being developed
     - ...potentially identify room for automation
 
