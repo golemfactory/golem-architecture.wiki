@@ -1,3 +1,29 @@
+## 16.01.2020 - Arch workshop - ...
+
+Agenda:
+- MB individual tasks:
+  - Collaborate on Payment API yaml specs
+  - Drive the API unified convention agreement
+    - Error info structures
+    - Status code approaches
+      - what status codes do we return and when?
+  - Collaborate on Yagna Daemon integration - from QA point of view
+    - Organize the test/functional scenarios
+    - Actually execute scenarios on code being developed
+    - ...potentially identify room for automation
+
+  ...potential tasks:
+  - P2P approach in LTG
+    - how can we enable yagna in browser???
+    - NAT traversal
+    - HTTP3 vs webRTC ? 
+  - Golem/Yagna network health monitoring
+    - "Sentry" 
+
+  - SDK approach strategy
+    - what should be included in SDK? 
+    - levels of SDK? 
+
 ## 14.01.2020 - Arch workshop - Yagna Sprint 3 demo dryrun
 
 **Agenda:**
