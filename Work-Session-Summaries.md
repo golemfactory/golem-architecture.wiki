@@ -3,7 +3,7 @@
 **Homework:**
 - Witek is still working on Provider Agent mock using old Market API specs. Maybe he should switch to Market API client code and update to latest 1.4.2 specs, and then continue with Provider mock.
 
-Agenda:
+**Agenda:**
 - MB individual tasks:
   - Collaborate on Payment API yaml specs
   - Drive the API unified convention agreement
@@ -27,6 +27,14 @@ Agenda:
   - SDK approach strategy
     - what should be included in SDK? 
     - levels of SDK? 
+
+**Notes:**
+- Re API conventions:
+  - Error response structures:
+    - Call it Error, include code and message
+    - Market API - OK?
+    - Activity API - rename ErrorMessage to Error, add 'code' field, get rid of ProblemDetails
+    - Payment API - rename ErrorMessage to Error, add 'code' field.
 
 ## 14.01.2020 - Arch workshop - Yagna Sprint 3 demo dryrun
 
