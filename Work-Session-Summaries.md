@@ -8,6 +8,33 @@
 **Agenda:**
 - SGX-85 task  -> MB, PCh, Borys
 
+## 21.01.2020 - Arch workshop - attempt daemon demo
+
+**Homework:**
+- MB run end to end
+  - run net MK1 router
+    cargo run --example ya_sb_router -l <port>
+    NOTE: must be run on non-standard port, see cmdline above
+  - run 1 daemon
+    set YAGNA_BUS_PORT=<gsbport1>
+    set YAGNA_HTTP_PORT=<restport1>
+    cargo run --bin yagna service run -d <datafolder1>
+  - run 2 daemon
+    set YAGNA_BUS_PORT=<gsbport2>
+    set YAGNA_HTTP_PORT=<restport2>
+    cargo run --bin yagna service run -d <datafolder2>
+  - generate 2 api keys (Req & Prov)
+
+  - play with sqlite client to explore the db???
+  - play with curl to run CreateActivity()???
+
+  - modify .NET clients to use api keys?
+    - how to propagate the negotiated agreement to the yagna daemon store???
+  - start GolemMarketMock
+
+**Agenda:**
+- SGX-85 task  -> MB, PCh, Borys
+
 
 ## 16.01.2020 - Arch workshop - ...
 
