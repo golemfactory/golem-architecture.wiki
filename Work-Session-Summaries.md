@@ -1,3 +1,14 @@
+## 30.01.2020 - Arch workshop - Security walkthrough 2 - SDP & Infrastructure review
+
+**Agenda:**
+- SGX-86 -> PR, PCh, MB, Borys
+
+## 23.01.2020 - Arch workshop - Security walkthrough 1 - Yagna Host architecture + Identity API
+
+**Agenda:**
+- SGX-85 task  -> MB, PCh, Borys
+
+
 ## 16.01.2020 - Arch workshop - ...
 
 **Homework:**
