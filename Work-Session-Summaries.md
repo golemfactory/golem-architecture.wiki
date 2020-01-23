@@ -8,6 +8,10 @@
 **Agenda:**
 - SGX-85 task  -> MB, PCh, Borys
 
+**Outcomes:**
+- Overview session completed. 
+- Waiting for compiled notes and concerns+questions in [https://docs.google.com/spreadsheets/d/12eNqG8vRAgaJxcCdqQzWsdcLZthsNzLwlMN35k3tHgw/edit]
+
 ## 21.01.2020 - Arch workshop - attempt daemon demo
 
 **Homework:**
