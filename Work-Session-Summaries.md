@@ -7,6 +7,7 @@
 
 **Agenda:**
 - Catch-up on Yagna work progress
+- Review modifications to BB05.1 (https://docs.google.com/document/d/1BXaN32ediXdBHljEApmznSfbuudTU8TmvOmHKl0gmQM/edit?ts=5e4a6ef5#heading=h.trwosuippahb)
 
 ## 30.01.2020 - Arch workshop - Security walkthrough 2 - SDP & Infrastructure review
 
