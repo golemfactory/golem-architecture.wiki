@@ -1,3 +1,13 @@
+## 20.02.2020 - Arch workshop - Security walkthrough 3 - Payment API
+
+**Agenda:**
+- SGX-112 -> AW, PR, PCh, MB, Borys
+
+## 18.02.2020 - Arch workshop - Yagna sync
+
+**Agenda:**
+- Catch-up on Yagna work progress
+
 ## 30.01.2020 - Arch workshop - Security walkthrough 2 - SDP & Infrastructure review
 
 **Agenda:**
