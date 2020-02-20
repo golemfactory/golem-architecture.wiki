@@ -1,3 +1,8 @@
+## 27.02.2020 - Arch workshop - Security walkthrough 4 - Payment API - Simple GNT Implementation
+
+**Agenda:**
+- SGX-112 -> DB, AW, PR, PCh, MB, Borys
+
 ## 20.02.2020 - Arch workshop - Security walkthrough 3 - Payment API
 
 **Agenda:**
