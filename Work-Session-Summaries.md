@@ -1,3 +1,41 @@
+## 05.03.2020 - Arch workshop - QA Approach brainstorm
+
+QA Aspects:
+- Test categories:
+  - Unit tests
+  - Aut. Integration tests
+  - Performance tests (pref. automated)
+  - Penetration tests???
+  - Network protocol tests
+    - Functional correctness
+    - Performance (eg. DDoS resilience????)
+- Security audits
+  - Payment scenarios (double spend, anti-sybil mechanisms...)
+  - Golem protocol security
+  - ExeUnit module security
+- UX audits
+  - CLI
+  - APIs
+  - SDK
+    - Docs
+    - Samples
+    - API adapters for different platforms/languages
+- QA Process
+  - Code Review
+  - Continuous Integration - yes/no?
+  - Issue flow & resolution priority (ie. need to assign resource to address pending)
+
+Re. tooling & automation ideas
+- Docker usage
+  - Docker compose as platform to enable test scaling (when applicable, ie. when proper net and market implementations exist)
+- JS test framework?
+  - can be ran in Node.js or
+  - can be ran from browser, with some UI (as interactive testing/troubleshooting)
+  - Unit Test management tool - for test suite management
+- Python test framework?
+  - Jupiter Notebook - useful tool for interactive activities
+  - 
+
 ## 27.02.2020 - Arch workshop - Security walkthrough 4 - Payment API - Simple GNT Implementation
 
 **Agenda:**
