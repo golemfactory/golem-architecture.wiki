@@ -1,5 +1,10 @@
 ## 05.03.2020 - Arch workshop - QA Approach brainstorm
 
+**Homework:**
+- MB Propose a skeleton for "Lightweight Golem Whitepaper for Integrators"
+
+**Outcomes:**
+
 QA Aspects:
 - Test categories:
   - Unit tests
@@ -35,6 +40,9 @@ Re. tooling & automation ideas
 - Python test framework?
   - Jupiter Notebook - useful tool for interactive activities
   - 
+
+
+
 
 ## 27.02.2020 - Arch workshop - Security walkthrough 4 - Payment API - Simple GNT Implementation
 
