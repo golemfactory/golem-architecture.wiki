@@ -1,3 +1,29 @@
+## 18.03.2020 - Arch workshop - Yagna Integration Team Kickoff prep
+
+**Homework:**
+- MB to prepare kickoff session for the Yagna Integration Team.
+- Agenda:
+  - Intro into Lightweight Golem concepts
+    - Integrator's Whitepaper - as a "map" for learning
+    - Yagna technical concept doc - as indication of architecture and components
+    - Walkthrough of the repo
+    - Integration Testing framework intents and requirements
+      - Automated setup - leverage eg. Docker/docker-compose
+        - IPFS performance testing framework - ask KubaKucharski for link again
+      - Functional scenarios
+        - Scenarios require REST API and CLI
+        - Probably Python preferred? Consider JS framework to enable in-browser test execution?
+        - Clear and readable definition of test scenarios
+        - Stepped execution
+      - Scaling & performance testing
+    - Kick-off tasks
+      - Open the repo, learn to run the whole setup of current Yagna (incl TestBed)
+      - Research Test Frameworks for REST and CLI 
+      - Propose patterns for Test Scenario maintenance
+      - Negotiaite issue raising-fixing interface to Yagna team (and agree priority of issue resolution)
+- 
+
+
 ## 05.03.2020 - Arch workshop - QA Approach brainstorm
 
 **Homework:**
