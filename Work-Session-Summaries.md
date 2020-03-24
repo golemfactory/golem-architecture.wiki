@@ -1,3 +1,9 @@
+## 24.03.2020 - Arch workshop - Yagna Integration Team Kickoff
+
+**Outcomes:**
+- Created Yagna Integration Project space:
+https://github.com/golemfactory/yagna/projects/3
+
 ## 18.03.2020 - Arch workshop - Yagna Integration Team Kickoff prep
 
 **Homework:**
