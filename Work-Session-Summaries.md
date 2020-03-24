@@ -1,5 +1,8 @@
 ## 24.03.2020 - Arch workshop - Yagna Integration Team Kickoff
 
+**Agenda:**
+- Slidedeck https://docs.google.com/presentation/d/1jPzFpdjYBlqj3BbvQ0uuZoAfeq3JMR_UpfKfA4rYiI4/edit#slide=id.g46c16ccc2b_0_55
+
 **Outcomes:**
 - Created Yagna Integration Project space:
 https://github.com/golemfactory/yagna/projects/3
