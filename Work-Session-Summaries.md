@@ -1,3 +1,9 @@
+## 02.04.2020 - Yagna Integration Team catchup
+
+**Agenda:**
+- Review of Kanban
+- Intro for Artur Zawlocki
+
 ## 24.03.2020 - Arch workshop - Yagna Integration Team Kickoff
 
 **Agenda:**
