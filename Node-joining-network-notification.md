@@ -50,4 +50,21 @@ We need to evaluate if it is worth to add additional network traffic, that most 
 My estimation is that we shouldn't add much less than Offers broadcasting causes, because Provider joining network is always subscribing Offers on the beginning.
 This event will be rather more lightweight, than broadcasts. It could contain our default NodeId and all secondary ids.
 
+## Agreement Permissions case
+
+There are 2 problems to solve:
+- Sharing ACL list between Nodes for Agreement
+- Synchronizing all the data for Agreement (Activities, Payments etc)
+
+Each Node having ACL list for any Agreement should track `NodeJoined` (name??) notifications.
+When receiving notification for Node on one of his list, he should send `AgreementSync` (name??) message to this Node.
+It is up to receiver to decide, if he wants to synchronize his state (or part of it??).
+
+### Problems and challenges
+
+- If we want to propagate anything, we need to know NodeIds. That means that ACL list should include NodeIds. This may limit access methods, which we can implement.
+- This can be only optimization mechanism. Nodes having ACL list should try repeatedly notify all other `grantees`. If `NodeJoined` will be missed, Node will have long time, before he gets synchronization.
+    - After we notified Node, we don't have to spam him anymore, because he will always keep ACL information
+    - If ACL changes we need notification
+    - Node having Agreement Permissions assigned should be later responsible for synchronizing state (after he was notified for the first time)
 
