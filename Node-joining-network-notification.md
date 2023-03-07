@@ -1,0 +1,39 @@
+# Node joining network notification
+
+This document describes proposal of new event broadcasted through network, which will notify other yagna daemons, that new Node joined. Each module in yagna will be able to listen for this event and react to it. This will allow us to implement new functionalities including Agreement permissions propagation.
+
+## Currently existing mechanism
+
+### Offers propagation
+
+To propagate Offers in p2p manner, Yagna Nodes are using concept of local neighborhood. Each Node have set of neighbors and relay Server is responsible for managing and returning information about neighborhoods. Neighborhood is only virtual, it has nothing to do with network topology and is computed based on hamming distance between NodeIds.
+
+Each Node sends subset of Offer ids known to him in random intervals. This subset always includes all his Offers and some part of Offers collected from other Nodes. Node receiving broadcasts checks if he saw Offer id before and if he didn't than:
+- He asks other Nodes for Offer details
+- Rebroadcasts Offer id to his neighborhood
+
+Offers are propagated by other occasions as well, like when Offer is first time subscribed on the market.
+
+As you can see, new Offer will be propagated to entire network, but old Offers will stop being propagated in the local neighborhood.
+
+### Drawbacks of propagation
+
+In this mechanism there is tradeoff between amount of unnecessary data sent through network and mean time, after which Requestor will get any Offer. We can regulate this by changing mean random broadcast time.
+But there is another problem related to neighborhood. To avoid making to many requests on relay, neighborhood is cached on yagna Node and cache is invalidated every few minutes. New Node joining network is invisible to other neighbors until cache timeout elapses.
+
+So the mean time, when Requestor gets Offers depends on configuration of these to value on other Nodes in the network and the size of the network.
+
+### `NewNeighbor` notification
+
+To improve mean Offer receiving time on Requestor side, notification mechanism was introduced. After Node joins the network it immediately sends `NewNeighbor` message to all neighbor Nodes. Market and net module of yagna daemon is listening for these broadcasts and does 2 things on receiving:
+- Invalidates neighborhood cache, so next broadcast will query relay for neighbors
+- Sends random subset of Offers known to this Node (in the same way as in cyclic broadcast case)
+
+This way Requestor receives Offers very fast and cyclic broadcast interval and cache invalidation could be made bigger, making network traffic smaller.
+
+## Mechanism proposed
+
+## Problems
+
+
+
