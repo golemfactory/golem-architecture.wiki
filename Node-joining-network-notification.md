@@ -33,7 +33,21 @@ This way Requestor receives Offers very fast and cyclic broadcast interval and c
 
 ## Mechanism proposed
 
-## Problems
+We could extend the same mechanism to make generic functionality for notifying, that Node appeared in the network.
+It would be enough to implement propagation mechanism like Offers broadcasting described.
 
+### Problems and challenges
+
+- This mechanism is rather optimization, because of it's unreliable nature. Broadcasts can be lost and yagna Node should still function properly, no code should depend on it.
+- We need to keep track of Nodes that appeared lately in the network to have stop condition for propagation, otherwise we will spam the network. There is a question how long we should keep Nodes registry (What in case when Node is shutdown few times in row?)
+- How should we handle lost network connection? This mechanism assumes, that we send message only on start, but maybe we should do this after we lost connection.
+- We will have scaling problems when network will grow. Offers broadcasting will for sure be replaced somehow, when sharding will be implemented. I don't have idea how to replace this mechanism.
+
+
+### Additional network traffic
+
+We need to evaluate if it is worth to add additional network traffic, that most of the Nodes won't use anyway.
+My estimation is that we shouldn't add much less than Offers broadcasting causes, because Provider joining network is always subscribing Offers on the beginning.
+This event will be rather more lightweight, than broadcasts. It could contain our default NodeId and all secondary ids.
 
 
